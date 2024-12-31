@@ -1,0 +1,70 @@
+{"animals": [{
+    "name": "Alligator",
+    "count": 3,
+    "scores": [4, 9, 15],
+    "pattern": {
+      "centre": {
+        "type": "WATER",
+        "height": 1
+      },
+      "otherSpaces": [
+        {
+          "offset": {
+            "s": -1,
+            "y": 0
+          },
+          "contents": {
+            "type": "WATER",
+            "height": 1
+          }
+        },
+        {"offset": {
+          "s": -2,
+          "y": 0
+        },
+          "contents":
+          {
+            "type": "LEAVES",
+            "height": 3
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "ArcticFox",
+    "count": 3,
+    "scores": [5, 10, 17],
+    "pattern": {
+      "centre": {
+        "type": "FIELD",
+        "height": 1
+      },
+      "otherSpaces":[
+        {"offset": {
+          "s": -1,
+          "y": 1
+        },
+          "contents":
+          {
+            "type": "LEAVES",
+            "height": 2
+          }
+        },
+        {"offset": {
+          "s": 1,
+          "y": 0
+        },
+          "contents":
+          {
+            "type": "LEAVES",
+            "height": 2
+          }
+        }
+      ]
+    }
+  }],
+  "spirits": [
+
+  ]
+}

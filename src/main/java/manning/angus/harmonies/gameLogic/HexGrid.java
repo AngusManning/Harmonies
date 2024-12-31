@@ -11,8 +11,8 @@ public interface HexGrid<T> {
         int y = coord.getY();
 
         ArrayList<HexCoord> neighbours = new ArrayList<>();
-        for (int[] vector : HexCoord.NEIGHBOURS) {
-            HexCoord neighbour = new HexCoord(s + vector[0], y + vector[1]);
+        for (HexCoord vector : HexCoord.NEIGHBOURS) {
+            HexCoord neighbour = coord.addTo(vector);
             if (isInGrid(neighbour)) {
                 neighbours.add(neighbour);
             }

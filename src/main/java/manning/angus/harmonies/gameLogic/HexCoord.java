@@ -1,7 +1,7 @@
 package manning.angus.harmonies.gameLogic;
 
 public class HexCoord {
-    public static final int[][] NEIGHBOURS = {{0,-1}, {1, -1}, {1, 1}, {0, 1}, {-1, 1}, {-1, -1}};
+    public static final HexCoord[] NEIGHBOURS = {new HexCoord(0,-1), new HexCoord(1, -1), new HexCoord(1, 1), new HexCoord(0, 1), new HexCoord(-1, 1), new HexCoord(-1, -1)};
     private int s;
     private int y;
 
@@ -24,5 +24,9 @@ public class HexCoord {
 
     public int getY() {
         return y;
+    }
+
+    public HexCoord addTo(HexCoord other) {
+        return new HexCoord(s + other.getS(), y + other.getY());
     }
 }

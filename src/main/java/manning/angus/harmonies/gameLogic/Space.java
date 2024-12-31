@@ -44,8 +44,12 @@ public class Space {
         return contents.size();
     }
 
-    public Tile[] getContents() {
-        return (Tile[]) contents.toArray();
+    public SpaceContents getContents() {
+        if (isEmpty()) {
+            return new SpaceContents();
+        } else {
+            return new SpaceContents(getHeight(), getTop());
+        }
     }
 
     public Optional<String> getAnimal() {

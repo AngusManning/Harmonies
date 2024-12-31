@@ -4,33 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/checkstyle-idea.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Started implementing game logic for landscapes">
       <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/Plan.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/HelloApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/HelloController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Board.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Game.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/HexCoord.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/HexGrid.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/RectHexGrid.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/RectHexGridIterator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Space.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Tile.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/WaterScoring.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/hello-view.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Card.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/SpaceContents.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/TilePattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/Cards.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/HexCoord.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/HexCoord.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/RectHexGrid.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/RectHexGrid.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Space.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Space.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,6 +34,11 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="2qykjkMVivIbbW7IZBdwWE0acJy" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -59,13 +49,17 @@
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/The Manics/Documents/Angu's stuff/Personal coding projects/java/Harmonies/src/main/java/manning/angus/harmonies/gameLogic/Utils&quot;
   }
 }</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="manning.angus.harmonies.gameLogic" />
       <recent name="manning.angus.harmonies" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\The Manics\Documents\Angu's stuff\Personal coding projects\java\Harmonies\src\main\java\manning\angus\harmonies\gameLogic\Utils" />
     </key>
   </component>
   <component name="RunManager" selected="Maven.Run">
@@ -119,6 +113,19 @@
       <option name="presentableId" value="Default" />
       <updated>1735581830169</updated>
     </task>
+    <task id="LOCAL-00001" summary="Started implementing game logic for landscapes">
+      <option name="closed" value="true" />
+      <created>1735642390213</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1735642390213</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Started implementing game logic for landscapes" />
+    <option name="LAST_COMMIT_MESSAGE" value="Started implementing game logic for landscapes" />
   </component>
 </project>

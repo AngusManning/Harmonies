@@ -1,8 +1,5 @@
 package manning.angus.harmonies.gameLogic;
 
-import java.util.ArrayList;
-import java.util.Iterator;
-
 public class RectHexGrid<T> implements HexGrid<T>, Iterable<T> {
     private final int width;
     private final int height;
