@@ -1,0 +1,28 @@
+package manning.angus.harmonies.gameLogic;
+
+public class HexCoord {
+    public static final int[][] NEIGHBOURS = {{0,-1}, {1, -1}, {1, 1}, {0, 1}, {-1, 1}, {-1, -1}};
+    private int s;
+    private int y;
+
+    public HexCoord(int s, int y) {
+        this.s = s;
+        this.y = y;
+    }
+
+    public void setS(int s) {
+        this.s = s;
+    }
+
+    public void setY(int y) {
+        this.y = y;
+    }
+
+    public int getS() {
+        return s;
+    }
+
+    public int getY() {
+        return y;
+    }
+}

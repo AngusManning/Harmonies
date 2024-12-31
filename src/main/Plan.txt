@@ -1,0 +1,14 @@
+board -
+ grid of spaces
+
+space -
+ stack of tiles
+ animal
+
+tile
+animal
+
+bag -
+ array list of tile count pairs
+ number of tiles
+ can draw tiles at random from bag
