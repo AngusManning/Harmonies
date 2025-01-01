@@ -29,4 +29,9 @@ public class HexCoord {
     public HexCoord addTo(HexCoord other) {
         return new HexCoord(s + other.getS(), y + other.getY());
     }
+
+    @Override
+    public String toString() {
+        return "(" + s + ", " + y + ")";
+    }
 }

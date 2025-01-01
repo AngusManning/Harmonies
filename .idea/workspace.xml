@@ -4,18 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Started implementing game logic for landscapes">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Card.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/SpaceContents.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/TilePattern.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/Cards.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Started implementing game logic for cards, some refactoring">
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Animal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/DefautScoringRules.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/GroupScoringRule.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/ScoringRule.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Spirit.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/TileScoringRule.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Board.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Board.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Card.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Card.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/HexCoord.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/HexCoord.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/RectHexGrid.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/RectHexGrid.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Space.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Space.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,7 +49,10 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/The Manics/Documents/Angu's stuff/Personal coding projects/java/Harmonies/src/main/java/manning/angus/harmonies/gameLogic/Utils&quot;
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/The Manics/Documents/Angu's stuff/Personal coding projects/java/Harmonies/src/main/java/manning/angus/harmonies/gameLogic/Utils&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15722656&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.43039444&quot;
   }
 }</component>
   <component name="RecentsManager">
@@ -61,10 +63,16 @@
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\The Manics\Documents\Angu's stuff\Personal coding projects\java\Harmonies\src\main\java\manning\angus\harmonies\gameLogic\Utils" />
     </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="manning.angus.harmonies" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="manning.angus.harmonies.gameLogic" />
+    </key>
   </component>
-  <component name="RunManager" selected="Maven.Run">
+  <component name="RunManager" selected="Application.Test">
     <configuration name="Test" type="Application" factoryName="Application">
-      <option name="MAIN_CLASS_NAME" value="Test" />
+      <option name="MAIN_CLASS_NAME" value="manning.angus.harmonies.Test" />
       <module name="Harmonies" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -121,11 +129,20 @@
       <option name="project" value="LOCAL" />
       <updated>1735642390213</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Started implementing game logic for cards, some refactoring">
+      <option name="closed" value="true" />
+      <created>1735648930812</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1735648930812</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Started implementing game logic for landscapes" />
-    <option name="LAST_COMMIT_MESSAGE" value="Started implementing game logic for landscapes" />
+    <MESSAGE value="Started implementing game logic for cards, some refactoring" />
+    <option name="LAST_COMMIT_MESSAGE" value="Started implementing game logic for cards, some refactoring" />
   </component>
 </project>

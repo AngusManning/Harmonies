@@ -57,7 +57,11 @@ public class Space {
     }
 
     public Tile getTop() {
-        return contents.get(contents.size() - 1);
+        if (contents.isEmpty()) {
+            return null;
+        } else {
+            return contents.get(contents.size() - 1);
+        }
     }
 
     public boolean isEmpty() {
