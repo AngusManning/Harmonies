@@ -1,4 +1,9 @@
-package manning.angus.harmonies.gameLogic;
+package manning.angus.harmonies.gamelogic.card;
+
+import manning.angus.harmonies.gamelogic.Space;
+import manning.angus.harmonies.gamelogic.TilePattern;
+import manning.angus.harmonies.gamelogic.hexgrid.HexGrid;
+import manning.angus.harmonies.gamelogic.scoring.ScoringRule;
 
 public class Spirit extends Card {
     private boolean played;
@@ -15,7 +20,8 @@ public class Spirit extends Card {
         return played;
     }
 
-    public ScoringRule getScoringRule() {
-        return scoringRule;
+    @Override
+    public Integer score(HexGrid<Space> board) {
+        return scoringRule.score(board);
     }
 }

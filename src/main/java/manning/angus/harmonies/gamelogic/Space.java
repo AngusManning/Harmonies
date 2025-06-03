@@ -1,4 +1,4 @@
-package manning.angus.harmonies.gameLogic;
+package manning.angus.harmonies.gamelogic;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,4 +1,6 @@
-package manning.angus.harmonies.gameLogic;
+package manning.angus.harmonies.gamelogic;
+
+import java.util.Objects;
 
 public class SpaceContents {
     private int height;
@@ -28,5 +30,16 @@ public class SpaceContents {
 
     public void setType(Tile type) {
         this.type = type;
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        SpaceContents other = (SpaceContents) o;
+        return (type == other.getType() && height == other.getHeight());
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(height, type);
     }
 }

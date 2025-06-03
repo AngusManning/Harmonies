@@ -1,4 +1,6 @@
-package manning.angus.harmonies.gameLogic;
+package manning.angus.harmonies.gamelogic;
+
+import manning.angus.harmonies.gamelogic.hexgrid.HexCoord;
 
 import java.util.Map;
 

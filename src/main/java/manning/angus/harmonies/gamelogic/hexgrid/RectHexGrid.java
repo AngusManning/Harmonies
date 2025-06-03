@@ -1,6 +1,10 @@
-package manning.angus.harmonies.gameLogic;
+package manning.angus.harmonies.gamelogic.hexgrid;
 
-public class RectHexGrid<T> implements HexGrid<T>, Iterable<T> {
+import javafx.util.Pair;
+
+import java.util.function.Supplier;
+
+public class RectHexGrid<T> implements HexGrid<T> {
     private final int width;
     private final int height;
     private final T[][] grid;
@@ -24,7 +28,7 @@ public class RectHexGrid<T> implements HexGrid<T>, Iterable<T> {
     }
 
     @Override
-    public void setCell(T value, HexCoord coord) {
+    public void setCell(HexCoord coord, T value) {
         if (isInGrid(coord)) {
             int[] gridCoord = hexCoordToGridCoord(coord);
             grid[gridCoord[0]][gridCoord[1]] = value;
@@ -38,7 +42,7 @@ public class RectHexGrid<T> implements HexGrid<T>, Iterable<T> {
         int[] gridCoord = hexCoordToGridCoord(coord);
         boolean inRectangle = (0 <= gridCoord[0] && gridCoord[0] < width) && (0 <= gridCoord[1] && gridCoord[1] < height);
         if (isInternal) {
-            inRectangle &= !(gridCoord[0] % 2 == 1 && gridCoord[2] == height - 1);
+            inRectangle &= !(gridCoord[0] % 2 == 1 && gridCoord[1] == height - 1);
         }
         return inRectangle;
     }
@@ -64,6 +68,14 @@ public class RectHexGrid<T> implements HexGrid<T>, Iterable<T> {
 
     public boolean isInternal() {
         return isInternal;
+    }
+
+    public void initialise(Supplier<T> initialiser) {
+        RectHexGridIterator<T> iterator = iterator();
+        while (iterator.hasNext()) {
+            Pair<HexCoord, T> pair = iterator.nextKV();
+            setCell(pair.getKey(), initialiser.get());
+        }
     }
 
     public RectHexGridIterator<T> iterator() {

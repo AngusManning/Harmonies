@@ -2,9 +2,18 @@ module manning.angus.harmonies {
     requires javafx.controls;
     requires javafx.fxml;
 
-
-    opens manning.angus.harmonies to javafx.fxml;
     exports manning.angus.harmonies;
-    exports manning.angus.harmonies.gameLogic;
-    opens manning.angus.harmonies.gameLogic to javafx.fxml;
+    opens manning.angus.harmonies to javafx.fxml;
+    exports manning.angus.harmonies.gamelogic;
+    opens manning.angus.harmonies.gamelogic to javafx.fxml;
+    exports manning.angus.harmonies.gamelogic.hexgrid;
+    opens manning.angus.harmonies.gamelogic.hexgrid to javafx.fxml;
+    exports manning.angus.harmonies.gamelogic.scoring;
+    opens manning.angus.harmonies.gamelogic.scoring to javafx.fxml;
+    exports manning.angus.harmonies.gamelogic.card;
+    opens manning.angus.harmonies.gamelogic.card to javafx.fxml;
+    exports manning.angus.harmonies.controller to javafx.fxml;
+    opens manning.angus.harmonies.controller to javafx.fxml;
+    exports manning.angus.harmonies.view to javafx.fxml;
+    opens manning.angus.harmonies.view to javafx.fxml;
 }

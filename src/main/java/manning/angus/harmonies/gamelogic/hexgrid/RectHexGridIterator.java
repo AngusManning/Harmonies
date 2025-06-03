@@ -1,14 +1,13 @@
-package manning.angus.harmonies.gameLogic;
+package manning.angus.harmonies.gamelogic.hexgrid;
 
 import javafx.util.Pair;
 
-import java.util.Iterator;
-
-public class RectHexGridIterator<T> implements Iterator<T> {
+public class RectHexGridIterator<T> implements HexGridIterator<T> {
     private RectHexGrid<T> grid;
     private HexCoord current;
     public RectHexGridIterator(RectHexGrid<T> grid) {
         this.grid = grid;
+        current = new HexCoord(0, 0);
     }
     @Override
     public boolean hasNext() {
@@ -35,6 +34,16 @@ public class RectHexGridIterator<T> implements Iterator<T> {
             gridCoord[0] = 0;
             gridCoord[1]++;
         }
-        return grid.gridCoordToHexCoord(gridCoord);
+        HexCoord next = grid.gridCoordToHexCoord(gridCoord);
+
+        if (!grid.isInGrid(next)) {
+            gridCoord[0]++;
+            if (gridCoord[0] >= grid.getWidth()) {
+                gridCoord[0] = 0;
+                gridCoord[1]++;
+            }
+            next = grid.gridCoordToHexCoord(gridCoord);
+        }
+        return next;
     }
 }

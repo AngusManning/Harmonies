@@ -1,10 +1,10 @@
-package manning.angus.harmonies.gameLogic;
+package manning.angus.harmonies.gamelogic.hexgrid;
 
 import java.util.ArrayList;
 
-public interface HexGrid<T> {
+public interface HexGrid<T> extends Iterable<T>{
     T getCell(HexCoord coord);
-    void setCell(T value, HexCoord coord);
+    void setCell(HexCoord coord, T value);
     boolean isInGrid(HexCoord coord);
     default ArrayList<HexCoord> getNeighbours(HexCoord coord) {
         int s = coord.getS();
@@ -19,4 +19,8 @@ public interface HexGrid<T> {
         }
 
         return neighbours;
-    }}
+    }
+
+    @Override
+    HexGridIterator<T> iterator();
+}

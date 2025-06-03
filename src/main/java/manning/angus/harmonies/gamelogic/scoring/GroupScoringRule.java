@@ -1,9 +1,11 @@
-package manning.angus.harmonies.gameLogic;
+package manning.angus.harmonies.gamelogic.scoring;
 
 import javafx.util.Pair;
+import manning.angus.harmonies.gamelogic.Space;
+import manning.angus.harmonies.gamelogic.SpaceContents;
+import manning.angus.harmonies.gamelogic.hexgrid.*;
 
 import java.util.*;
-import java.util.function.BiPredicate;
 
 public class GroupScoringRule extends ScoringRule {
     private final Map<Integer, Integer> scorePerGroup;
@@ -15,34 +17,34 @@ public class GroupScoringRule extends ScoringRule {
     }
 
     @Override
-    public int score(RectHexGrid<Space> board) {
+    public int score(HexGrid<Space> board) {
         int totalScore = 0;
-        RectHexGrid<Boolean> scored = new RectHexGrid<>(board.getWidth(), board.getHeight(), board.isInternal());
-        RectHexGridIterator<Space> iterator = board.iterator();
+        HexGridIterator<Space> iterator = board.iterator();
+        Set<HexCoord> scored = new HashSet<>();
         while (iterator.hasNext()) {
             Pair<HexCoord, Space> pair = iterator.nextKV();
             HexCoord coord = pair.getKey();
             SpaceContents space = pair.getValue().getContents();
 
-            if (!scored.getCell(coord) && scoringTiles.contains(space)) {
+            if (!scored.contains(coord) && scoringTiles.contains(space)) {
                 totalScore += scoreGroup(coord, board, scored);
             }
         }
         return totalScore;
     }
 
-    private int scoreGroup(HexCoord coord, RectHexGrid<Space> board, RectHexGrid<Boolean> scored) {
+    private int scoreGroup(HexCoord coord, HexGrid<Space> board, Set<HexCoord> scored) {
         Queue<HexCoord> toVisit = new LinkedList<>();
         Set<HexCoord> seen = new TreeSet<>();
         toVisit.add(coord);
-        toVisit.add(coord);
+        seen.add(coord);
 
         while (!toVisit.isEmpty()) {
             HexCoord current = toVisit.remove();
-            scored.setCell(true, current);
+            scored.add(current);
             for (HexCoord neighbourCoord : board.getNeighbours(coord)) {
                 Space neighbour = board.getCell(neighbourCoord);
-                if (scoringTiles.contains(neighbour.getContents()) && !seen.contains(current)) {
+                if (scoringTiles.contains(neighbour.getContents()) && !seen.contains(neighbourCoord)) {
                     toVisit.add(neighbourCoord);
                     seen.add(neighbourCoord);
                 }
@@ -55,7 +57,7 @@ public class GroupScoringRule extends ScoringRule {
     private int getScoreForSize(int size) {
         int score = 0;
         for (int threshold : scorePerGroup.keySet()) {
-            if (size > threshold) {
+            if (size >= threshold) {
                 score = scorePerGroup.get(size);
             }
         }

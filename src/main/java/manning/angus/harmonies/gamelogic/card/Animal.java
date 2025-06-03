@@ -1,4 +1,8 @@
-package manning.angus.harmonies.gameLogic;
+package manning.angus.harmonies.gamelogic.card;
+
+import manning.angus.harmonies.gamelogic.Space;
+import manning.angus.harmonies.gamelogic.TilePattern;
+import manning.angus.harmonies.gamelogic.hexgrid.HexGrid;
 
 public class Animal extends Card {
     private final int total;
@@ -17,7 +21,11 @@ public class Animal extends Card {
         return total == played;
     }
 
-    public int score() {
+    @Override
+    public Integer score(HexGrid<Space> board) {
+        if (played == 0) {
+            return 0;
+        }
         return scores[played - 1];
     }
 }

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import manning.angus.harmonies.view.*?>
+
+<VBox prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="manning.angus.harmonies.controller.TestController">
+    <StackPane>
+        <ImageView>
+            <Image preserveRatio="true" requestedWidth="500" url="@../Images/LandBoard.jpg" />
+        </ImageView>
+        <BoardView fx:id="boardView" height="330.0" scale="63" width="290.0">
+         <StackPane.margin>
+            <Insets />
+         </StackPane.margin></BoardView>
+    </StackPane>
+    <Label fx:id="testLabel" />
+    <ChoiceBox fx:id="tileTypes"/>
+</VBox>

@@ -1,19 +1,24 @@
-package manning.angus.harmonies.gameLogic;
+package manning.angus.harmonies.gamelogic;
 
-import javafx.util.Pair;
+import manning.angus.harmonies.gamelogic.card.Animal;
+import manning.angus.harmonies.gamelogic.hexgrid.DefaultHexGrids;
+import manning.angus.harmonies.gamelogic.hexgrid.HexCoord;
+import manning.angus.harmonies.gamelogic.hexgrid.HexGrid;
+import manning.angus.harmonies.gamelogic.scoring.DefautScoringRules;
+import manning.angus.harmonies.gamelogic.scoring.ScoringRule;
 
 import java.util.*;
 
 public class Board {
     private final int width;
     private final int height;
-    private final RectHexGrid<Space> board;
+    private final HexGrid<Space> board;
     private final Set<ScoringRule> scoringRules;
 
-    public Board (int width, int height, boolean isInternal, ScoringRule waterScoring) {
+    public Board (int width, int height, ScoringRule waterScoring) {
         this.width = width;
         this.height = height;
-        board = new RectHexGrid<Space>(width, height, isInternal);
+        board = DefaultHexGrids.rectangularHexGrid(width, height, Space::new);
         scoringRules = Set.of(DefautScoringRules.TREE, DefautScoringRules.FIELD, DefautScoringRules.MOUNTAIN, DefautScoringRules.BUILDING, waterScoring);
     }
 
@@ -63,5 +68,9 @@ public class Board {
         } else {
             throw new RuntimeException("Tried to place a " + animal.getName() + " on an invalid tile at " + position);
         }
+    }
+
+    public HexGrid<Space> getGrid() {
+        return board;
     }
 }

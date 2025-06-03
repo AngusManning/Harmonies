@@ -1,8 +1,11 @@
-package manning.angus.harmonies.gameLogic;
+package manning.angus.harmonies.gamelogic.card;
 
 import javafx.scene.image.Image;
-
-import java.util.stream.Stream;
+import manning.angus.harmonies.gamelogic.Board;
+import manning.angus.harmonies.gamelogic.Space;
+import manning.angus.harmonies.gamelogic.TilePattern;
+import manning.angus.harmonies.gamelogic.hexgrid.HexCoord;
+import manning.angus.harmonies.gamelogic.hexgrid.HexGrid;
 
 public abstract class Card {
     private final String name;
@@ -28,4 +31,6 @@ public abstract class Card {
     public Image getArt() {
         return art;
     }
+
+    public abstract Integer score(HexGrid<Space> board);
 }
