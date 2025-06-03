@@ -1,16 +1,101 @@
 package manning.angus.harmonies.gamelogic;
 
 import manning.angus.harmonies.gamelogic.card.Animal;
-import manning.angus.harmonies.gamelogic.hexgrid.HexCoord;
+import manning.angus.harmonies.gamelogic.scoring.DefautScoringRules;
 
-import java.util.List;
+import java.util.*;
+import java.util.stream.Stream;
 
 public class Game {
     private List<Animal> animalDeck;
+    private List<Animal> shop;
     private List<Seat> seats;
+    private List<Tile> bag;
+    private List<List<Tile>> tilePool;
     private int turn;
 
-    private List<Animal> getShop() {
-        return animalDeck.stream().limit(5).toList();
+    public Game(List<Player> players) {
+        seats = new ArrayList<>(players.size());
+        for (Player player : players) {
+            Board board = new Board(5, 5, DefautScoringRules.RIVER);
+            seats.add(new Seat(player, board, this));
+        }
+
+        bag = new ArrayList<>();
+        bag.addAll(Stream.generate(() -> Tile.LEAVES).limit(19).toList());
+        bag.addAll(Stream.generate(() -> Tile.TRUNK).limit(21).toList());
+        bag.addAll(Stream.generate(() -> Tile.MOUNTAIN).limit(23).toList());
+        bag.addAll(Stream.generate(() -> Tile.FIELD).limit(19).toList());
+        bag.addAll(Stream.generate(() -> Tile.BUILDING).limit(15).toList());
+        bag.addAll(Stream.generate(() -> Tile.WATER).limit(23).toList());
+        Collections.shuffle(bag);
+
+        tilePool = new ArrayList<>(5);
+        for (int i = 0; i < 5; i++) {
+            pullFromBag();
+        }
+
+        animalDeck = new ArrayList<>();
+        //populate animal deck
+
+        shop = new ArrayList<>(5);
+        for (int i = 0; i < 5; i++) {
+            drawFromDeck();
+        }
+
+        turn = 0;
+    }
+
+    public List<List<Tile>> getTilePool() {
+        return tilePool;
+    }
+
+    private boolean pullFromBag() {
+        if (bag.size() < 3) {
+            return false;
+        }
+        List<Tile> hand = new ArrayList<>(3);
+        for (int i = 0; i < 3; i++) {
+            hand.add(bag.remove(0));
+        }
+        tilePool.add(hand);
+        return true;
+    }
+
+    public boolean removeHand(List<Tile> hand) {
+        if (tilePool.contains(hand)) {
+            tilePool.remove(hand);
+            pullFromBag();
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public List<Animal> getShop() {
+        return shop;
+    }
+
+    private boolean drawFromDeck() {
+        if (animalDeck.isEmpty()) {
+            return false;
+        }
+        shop.add(animalDeck.remove(0));
+        return true;
+    }
+
+    public boolean removeCard(Animal card) {
+        if (shop.contains(card)) {
+            shop.remove(card);
+            drawFromDeck();
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    public void nextTurn() {
+        turn = turn + 1 % seats.size();
+        seats.get(turn).startTurn();
     }
 }

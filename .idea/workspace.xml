@@ -4,42 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Added modular scoring rules">
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Player.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Seat.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/hexgrid/DefaultHexGrids.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/hexgrid/DynamicHexGrid.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/hexgrid/HexGridIterator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/scoring/ScoringRule.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/BoardClickHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/BoardView.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TilePaints.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/test.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Rudimentary test UI">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/HelloApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/HelloApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/HelloController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Animal.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Animal.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Board.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Board.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Card.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Card.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/DefautScoringRules.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/scoring/DefautScoringRules.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Game.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Game.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/GroupScoringRule.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/scoring/GroupScoringRule.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/HexCoord.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/hexgrid/HexCoord.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/HexGrid.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/hexgrid/HexGrid.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/RectHexGrid.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/hexgrid/RectHexGrid.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/RectHexGridIterator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/hexgrid/RectHexGridIterator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/ScoringRule.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Space.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Space.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/SpaceContents.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/SpaceContents.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Spirit.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Spirit.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/Tile.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Tile.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/TilePattern.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/TilePattern.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/TileScoringRule.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/scoring/TileScoringRule.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gameLogic/WaterScoring.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/hello-view.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Game.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Game.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Seat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Seat.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -172,14 +140,23 @@
       <option name="project" value="LOCAL" />
       <updated>1735732128205</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Rudimentary test UI">
+      <option name="closed" value="true" />
+      <created>1748978438360</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1748978438360</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Started implementing game logic for landscapes" />
     <MESSAGE value="Started implementing game logic for cards, some refactoring" />
     <MESSAGE value="Added modular scoring rules" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added modular scoring rules" />
+    <MESSAGE value="Rudimentary test UI" />
+    <option name="LAST_COMMIT_MESSAGE" value="Rudimentary test UI" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
