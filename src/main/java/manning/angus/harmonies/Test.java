@@ -22,8 +22,9 @@ public class Test {
         board.playTile(Tile.WATER, new HexCoord(1, 2));
         board.playTile(Tile.TRUNK, new HexCoord(1, 3));
         board.playTile(Tile.LEAVES, new HexCoord(1, 3));
-        board.playTile(Tile.BUILDING, new HexCoord(2, 0));
-        board.playTile(Tile.BUILDING, new HexCoord(2, 0));
+        board.playTile(Tile.FIELD, new HexCoord(2, 0));
+//        board.playTile(Tile.BUILDING, new HexCoord(2, 0));
+//        board.playTile(Tile.BUILDING, new HexCoord(2, 0));
         board.playTile(Tile.WATER, new HexCoord(2, 1));
         board.playTile(Tile.BUILDING, new HexCoord(2, 2));
         board.playTile(Tile.TRUNK, new HexCoord(2, 3));

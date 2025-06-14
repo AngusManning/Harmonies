@@ -6,7 +6,7 @@
 <?import javafx.scene.layout.*?>
 <?import manning.angus.harmonies.view.*?>
 
-<VBox prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="manning.angus.harmonies.controller.TestController">
+<VBox prefHeight="750.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="manning.angus.harmonies.controller.TestController">
     <StackPane>
         <ImageView>
             <Image preserveRatio="true" requestedWidth="500" url="@../Images/LandBoard.jpg" />
@@ -16,6 +16,8 @@
             <Insets />
          </StackPane.margin></BoardView>
     </StackPane>
-    <Label fx:id="testLabel" />
-    <ChoiceBox fx:id="tileTypes"/>
+    <Label fx:id="score" />
+    <ChoiceBox fx:id="tileTypes" />
+    <TileView size="50" tile="BUILDING"/>
+    <HandView fx:id="hand" prefHeight="146.0" prefWidth="600.0" tileSize="50" />
 </VBox>

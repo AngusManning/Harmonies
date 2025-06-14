@@ -54,7 +54,9 @@ public class Board {
         return adjacentTypes.size() >= 3 ? 5 : 0;
     }
 
-
+    public boolean canPlayTile(Tile tile, HexCoord position) {
+        return board.getCell(position).canPlaceTile(tile);
+    }
 
     public void playTile(Tile tile, HexCoord position) {
         Space target = board.getCell(position);
@@ -72,5 +74,9 @@ public class Board {
 
     public HexGrid<Space> getGrid() {
         return board;
+    }
+
+    public Space getSpace(HexCoord coord) {
+        return board.getCell(coord);
     }
 }

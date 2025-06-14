@@ -36,12 +36,14 @@ public class DefautScoringRules {
     public static final ScoringRule BUILDING = new TileScoringRule((coord, board) -> {
         Set<Tile> adjacentTypes = new HashSet<>();
         for (HexCoord neighbourCoord : board.getNeighbours(coord)) {
-            adjacentTypes.add(board.getCell(neighbourCoord).getTop());
+            if (!board.getCell(neighbourCoord).isEmpty()) {
+                adjacentTypes.add(board.getCell(neighbourCoord).getTop());
+            }
         }
         return adjacentTypes.size() >= 3;
     }, Map.of(new SpaceContents(2, Tile.BUILDING), 5));
 
-    public static final ScoringRule RIVER = new TileScoringRule(NONE, Map.of());
+    public static final ScoringRule RIVER = new RiverScoringRule();
 
     public static final ScoringRule ISLANDS = new GroupScoringRule(Map.of(1, 5), Set.of(
             new SpaceContents(1, Tile.TRUNK),
@@ -54,6 +56,7 @@ public class DefautScoringRules {
             new SpaceContents(3, Tile.MOUNTAIN),
             new SpaceContents(1, Tile.BUILDING),
             new SpaceContents(2, Tile.BUILDING),
-            new SpaceContents(1, Tile.FIELD)
+            new SpaceContents(1, Tile.FIELD),
+            new SpaceContents()
     ));
 }

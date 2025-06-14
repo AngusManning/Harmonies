@@ -42,7 +42,7 @@ public class GroupScoringRule extends ScoringRule {
         while (!toVisit.isEmpty()) {
             HexCoord current = toVisit.remove();
             scored.add(current);
-            for (HexCoord neighbourCoord : board.getNeighbours(coord)) {
+            for (HexCoord neighbourCoord : board.getNeighbours(current)) {
                 Space neighbour = board.getCell(neighbourCoord);
                 if (scoringTiles.contains(neighbour.getContents()) && !seen.contains(neighbourCoord)) {
                     toVisit.add(neighbourCoord);
@@ -58,7 +58,7 @@ public class GroupScoringRule extends ScoringRule {
         int score = 0;
         for (int threshold : scorePerGroup.keySet()) {
             if (size >= threshold) {
-                score = scorePerGroup.get(size);
+                score = scorePerGroup.get(threshold);
             }
         }
         return score;
