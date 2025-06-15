@@ -4,17 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Started adding rough game logic">
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/scoring/RiverScoringRule.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/HandView.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileView.java" afterDir="false" />
+    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Scoring now fully works">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/Test.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Board.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Board.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/scoring/DefautScoringRules.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/scoring/DefautScoringRules.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/scoring/GroupScoringRule.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/scoring/GroupScoringRule.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/HandView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/HandView.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileView.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/test.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/test.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -194,7 +188,15 @@
       <option name="project" value="LOCAL" />
       <updated>1748981020479</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Scoring now fully works">
+      <option name="closed" value="true" />
+      <created>1749923206894</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1749923206894</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -203,7 +205,8 @@
     <MESSAGE value="Added modular scoring rules" />
     <MESSAGE value="Rudimentary test UI" />
     <MESSAGE value="Started adding rough game logic" />
-    <option name="LAST_COMMIT_MESSAGE" value="Started adding rough game logic" />
+    <MESSAGE value="Scoring now fully works" />
+    <option name="LAST_COMMIT_MESSAGE" value="Scoring now fully works" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

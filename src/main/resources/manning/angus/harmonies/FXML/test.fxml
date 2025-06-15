@@ -16,8 +16,7 @@
             <Insets />
          </StackPane.margin></BoardView>
     </StackPane>
-    <Label fx:id="score" />
-    <ChoiceBox fx:id="tileTypes" />
-    <TileView size="50" tile="BUILDING"/>
-    <HandView fx:id="hand" prefHeight="146.0" prefWidth="600.0" tileSize="50" />
+    <Label fx:id="score" text="0" />
+<!--    <ChoiceBox fx:id="tileTypes" />-->
+    <HandView fx:id="hand" prefHeight="100.0" prefWidth="600.0" tileSize="100" />
 </VBox>

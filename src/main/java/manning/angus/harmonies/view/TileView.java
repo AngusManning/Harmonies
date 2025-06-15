@@ -5,7 +5,12 @@ import javafx.beans.NamedArg;
 import javafx.scene.canvas.Canvas;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.paint.Color;
+import javafx.scene.paint.CycleMethod;
+import javafx.scene.paint.RadialGradient;
+import javafx.scene.paint.Stop;
 import manning.angus.harmonies.gamelogic.Tile;
+
+import java.util.List;
 
 public class TileView extends Canvas {
     private Tile tile;
@@ -23,14 +28,14 @@ public class TileView extends Canvas {
         Platform.runLater(() -> {
             GraphicsContext gc = getGraphicsContext2D();
             gc.clearRect(0, 0, size, size);
-            gc.setFill(TilePaints.getPaint(tile));
-            gc.fillOval(0, 0, size, size);
 
             if (selected) {
-                gc.setStroke(Color.BLUE);
-                gc.setLineWidth((double) size / 10);
-                gc.strokeOval(0, 0, size, size);
+                gc.setFill(new RadialGradient(0, 0, size * 0.5, size * 0.5, size * 0.5, false, CycleMethod.NO_CYCLE, List.of(new Stop(0.9, Color.BLUE), new Stop(1, Color.TRANSPARENT))));
+                gc.fillOval(0, 0, size, size);
             }
+
+            gc.setFill(TilePaints.getPaint(tile));
+            gc.fillOval(size * 0.05, size * 0.05, size * 0.9, size * 0.9);
         });
     }
 
