@@ -30,11 +30,12 @@ public class TileView extends Canvas {
             gc.clearRect(0, 0, size, size);
 
             if (selected) {
-                gc.setFill(new RadialGradient(0, 0, size * 0.5, size * 0.5, size * 0.5, false, CycleMethod.NO_CYCLE, List.of(new Stop(0.9, Color.BLUE), new Stop(1, Color.TRANSPARENT))));
+                gc.setFill(new RadialGradient(0, 0, size * 0.5, size * 0.5, size * 0.5, false, CycleMethod.NO_CYCLE, List.of(new Stop(0.9, TileGraphics.getColor(tile)), new Stop(1, Color.TRANSPARENT))));
                 gc.fillOval(0, 0, size, size);
             }
 
-            gc.setFill(TilePaints.getPaint(tile));
+//            gc.drawImage(TileGraphics.getImage(tile), size * 0.05, size * 0.05, size * 0.9, size * 0.9);
+            gc.setFill(TileGraphics.getColor(tile));
             gc.fillOval(size * 0.05, size * 0.05, size * 0.9, size * 0.9);
         });
     }

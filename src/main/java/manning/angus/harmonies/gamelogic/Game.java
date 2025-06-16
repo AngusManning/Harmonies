@@ -44,6 +44,7 @@ public class Game {
         }
 
         turn = 0;
+        seats.get(0).startTurn();
     }
 
     public List<List<Tile>> getTilePool() {
@@ -97,5 +98,9 @@ public class Game {
     public void nextTurn() {
         turn = turn + 1 % seats.size();
         seats.get(turn).startTurn();
+    }
+
+    public Optional<Seat> getSeat(Player player) {
+        return seats.stream().filter(s -> s.getPlayer() == player).findFirst();
     }
 }

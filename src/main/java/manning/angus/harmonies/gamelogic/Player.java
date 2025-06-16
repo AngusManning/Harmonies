@@ -10,4 +10,13 @@ public class Player {
     public String getName() {
         return name;
     }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (obj instanceof Player) {
+            return ((Player) obj).getName().equals(name);
+        } else {
+            return false;
+        }
+    }
 }

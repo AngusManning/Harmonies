@@ -4,19 +4,19 @@ import javafx.beans.NamedArg;
 import javafx.geometry.Point2D;
 import javafx.scene.canvas.Canvas;
 import javafx.scene.canvas.GraphicsContext;
-import javafx.scene.image.Image;
 import javafx.scene.input.MouseEvent;
 import javafx.scene.paint.Color;
 import javafx.scene.text.Font;
 import javafx.scene.transform.Affine;
-import javafx.scene.transform.Translate;
+import javafx.scene.transform.Rotate;
 import javafx.util.Pair;
-import manning.angus.harmonies.gamelogic.Board;
 import manning.angus.harmonies.gamelogic.Space;
 import manning.angus.harmonies.gamelogic.SpaceContents;
 import manning.angus.harmonies.gamelogic.hexgrid.HexCoord;
 import manning.angus.harmonies.gamelogic.hexgrid.HexGrid;
 import manning.angus.harmonies.gamelogic.hexgrid.HexGridIterator;
+
+import java.util.Random;
 
 public class BoardView extends Canvas {
     private HexGrid<Space> board;
@@ -53,8 +53,12 @@ public class BoardView extends Canvas {
                 SpaceContents contents = space.getValue().getContents();
                 Point2D spaceLoc = space.getKey().toCartesian();
                 spaceLoc = spaceLoc.multiply(scale);
-                gc.setFill(TilePaints.getPaint(contents.getType()));
+                gc.save();
+                gc.setTransform(new Affine(new Rotate(getPseudoRandomAngle(spaceLoc), spaceLoc.getX() + scale * 0.5, spaceLoc.getY() + scale * 0.5)));
+//                gc.drawImage(TileGraphics.getImage(contents.getType()), spaceLoc.getX() + scale * 0.1, spaceLoc.getY() + scale * 0.1, scale * 0.8, scale * 0.8);
+                gc.setFill(TileGraphics.getColor(contents.getType()));
                 gc.fillOval(spaceLoc.getX() + scale * 0.1, spaceLoc.getY() + scale * 0.1, scale * 0.8, scale * 0.8);
+                gc.restore();
                 gc.setFill(Color.BLACK);
                 gc.fillText(Integer.toString(contents.getHeight()), spaceLoc.getX() + scale * 0.4, spaceLoc.getY() + scale * 0.6);
             }
@@ -75,5 +79,12 @@ public class BoardView extends Canvas {
 
     public void setBoardClickHandler(BoardClickHandler handler) {
         boardClickHandler = handler;
+    }
+
+    private double getPseudoRandomAngle(Point2D location) {
+        Random random = new Random(Double.doubleToLongBits(Math.pow(2, location.getX() % 23) + Math.pow(3, location.getY() % 17)));
+        random.nextInt();
+        random.nextInt();
+        return ((double) random.nextInt() / Integer.MAX_VALUE) * 180;
     }
 }
