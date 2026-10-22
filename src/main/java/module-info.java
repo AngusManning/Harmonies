@@ -1,6 +1,7 @@
 module manning.angus.harmonies {
     requires javafx.controls;
     requires javafx.fxml;
+    requires com.fasterxml.jackson.databind;
 
     exports manning.angus.harmonies;
     opens manning.angus.harmonies to javafx.fxml;

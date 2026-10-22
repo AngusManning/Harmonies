@@ -84,4 +84,22 @@ public class HexCoord implements Comparable {
 
         return potentials.stream().sorted(Comparator.comparingDouble(coord -> coord.toCartesian().distance(x, y))).findFirst().get();
     }
+
+//    Rotates coordinate x degrees clockwise about the origin and round to the nearest grid space
+    public HexCoord rotate(double degrees) {
+        double radians = Math.toRadians(degrees);
+        Point2D cartesian = toCartesian();
+        double new_x = cartesian.getX() * Math.cos(radians) - cartesian.getY() * Math.sin(radians);
+        double new_y = cartesian.getX() * Math.sin(radians) + cartesian.getY() * Math.cos(radians);
+        return fromCartesian(new_x, new_y);
+    }
+
+//    Test main method
+    public static void main(String[] args) {
+        HexCoord coord = new HexCoord(0, 1);
+        for (int i = 0; i <= 360; i += 60) {
+            System.out.println("Rotating " + coord + " " + i + " degrees gives " + coord.rotate(i));
+        }
+        System.out.println("Rotating (2,-1) 60 degrees gives " + new HexCoord(2,-1).rotate(60) + " (expected (1,1))");
+    }
 }

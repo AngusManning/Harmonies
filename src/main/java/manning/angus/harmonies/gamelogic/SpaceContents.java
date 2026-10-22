@@ -34,6 +34,9 @@ public class SpaceContents {
 
     @Override
     public boolean equals(Object o) {
+        if (! (o instanceof SpaceContents)) {
+            return false;
+        }
         SpaceContents other = (SpaceContents) o;
         return (type == other.getType() && height == other.getHeight());
     }
