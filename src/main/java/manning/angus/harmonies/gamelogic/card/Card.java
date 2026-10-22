@@ -51,5 +51,9 @@ public abstract class Card {
         return artUrl;
     }
 
+    public TilePattern getPattern() {
+        return pattern;
+    }
+
     public abstract Integer score(HexGrid<Space> board);
 }

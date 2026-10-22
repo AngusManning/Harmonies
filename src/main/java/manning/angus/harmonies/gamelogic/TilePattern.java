@@ -1,5 +1,8 @@
 package manning.angus.harmonies.gamelogic;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import manning.angus.harmonies.gamelogic.card.Animal;
 import manning.angus.harmonies.gamelogic.hexgrid.HexCoord;
 import manning.angus.harmonies.gamelogic.hexgrid.HexGrid;
 
@@ -9,7 +12,7 @@ public class TilePattern {
     private SpaceContents centre;
     private Map<HexCoord, SpaceContents> otherSpaces;
 
-    public TilePattern(SpaceContents centre, Map<HexCoord, SpaceContents> otherSpaces) {
+    public TilePattern(@JsonProperty("centre") SpaceContents centre, @JsonProperty("otherSpaces") Map<HexCoord, SpaceContents> otherSpaces) {
         this.centre = centre;
         this.otherSpaces = otherSpaces;
     }
@@ -52,5 +55,27 @@ public class TilePattern {
 
 //      Return false if there were no matches for any of the rotations
         return false;
+    }
+
+    public static void main(String[] args) {
+        TilePattern testPattern = new TilePattern(
+                new SpaceContents(1, Tile.FIELD),
+                Map.of(
+                        new HexCoord(1,0), new SpaceContents(1, Tile.FIELD),
+                        new HexCoord(-1, 0), new SpaceContents(2, Tile.LEAVES)
+                )
+        );
+
+        ObjectMapper mapper = new ObjectMapper();
+
+        try {
+            String json = mapper.writerWithDefaultPrettyPrinter().writeValueAsString(testPattern);
+            System.out.println(json);
+            TilePattern readPattern = mapper.readerFor(TilePattern.class).readValue(json);
+            System.out.println("Centre: " + readPattern.centre);
+            System.out.println("Other spaces: " + readPattern.otherSpaces);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 }

@@ -4,17 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Scoring now fully works">
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Card logic implemented">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/HelloApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/HelloApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/Test.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/SpaceContents.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/SpaceContents.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/TilePattern.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/TilePattern.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Animal.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Animal.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Card.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Card.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/hexgrid/HexCoord.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/hexgrid/HexCoord.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/Cards.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/Cards.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,10 +22,10 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="FxmlFile" />
         <option value="Interface" />
         <option value="Enum" />
         <option value="Class" />
+        <option value="FxmlFile" />
       </list>
     </option>
   </component>
@@ -92,7 +90,20 @@
       <recent name="manning.angus.harmonies.gameLogic" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Test">
+  <component name="RunManager" selected="Application.Animal">
+    <configuration name="Animal" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="manning.angus.harmonies.gamelogic.card.Animal" />
+      <module name="Harmonies" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="manning.angus.harmonies.gamelogic.card.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="HexCoord" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="manning.angus.harmonies.gamelogic.hexgrid.HexCoord" />
       <module name="Harmonies" />
@@ -106,9 +117,35 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="SpaceContents" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="manning.angus.harmonies.gamelogic.SpaceContents" />
+      <module name="Harmonies" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="manning.angus.harmonies.gamelogic.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Test" type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="manning.angus.harmonies.Test" />
       <module name="Harmonies" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TilePattern" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="manning.angus.harmonies.gamelogic.TilePattern" />
+      <module name="Harmonies" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="manning.angus.harmonies.gamelogic.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -173,13 +210,19 @@
     </configuration>
     <list>
       <item itemvalue="Application.Test" />
+      <item itemvalue="Application.Animal" />
       <item itemvalue="Application.HexCoord" />
+      <item itemvalue="Application.SpaceContents" />
+      <item itemvalue="Application.TilePattern" />
       <item itemvalue="Maven.Run" />
       <item itemvalue="Maven.Debug" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Animal" />
+        <item itemvalue="Application.TilePattern" />
         <item itemvalue="Application.HexCoord" />
+        <item itemvalue="Application.SpaceContents" />
       </list>
     </recent_temporary>
   </component>
@@ -248,7 +291,15 @@
       <option name="project" value="LOCAL" />
       <updated>1750028166486</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="Card logic implemented">
+      <option name="closed" value="true" />
+      <created>1792680688549</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1792680688549</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -259,7 +310,8 @@
     <MESSAGE value="Started adding rough game logic" />
     <MESSAGE value="Scoring now fully works" />
     <MESSAGE value="Hand tile selection works" />
-    <option name="LAST_COMMIT_MESSAGE" value="Hand tile selection works" />
+    <MESSAGE value="Card logic implemented" />
+    <option name="LAST_COMMIT_MESSAGE" value="Card logic implemented" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -270,7 +322,7 @@
         </breakpoint>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/main/java/manning/angus/harmonies/Test.java</url>
-          <line>68</line>
+          <line>73</line>
           <option name="timeStamp" value="11" />
         </line-breakpoint>
       </breakpoints>

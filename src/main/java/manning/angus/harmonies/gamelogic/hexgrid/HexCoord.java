@@ -1,19 +1,30 @@
 package manning.angus.harmonies.gamelogic.hexgrid;
 
+import com.fasterxml.jackson.annotation.JsonKey;
+import com.fasterxml.jackson.annotation.JsonProperty;
+import com.fasterxml.jackson.core.type.TypeReference;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import javafx.geometry.Point2D;
+import manning.angus.harmonies.gamelogic.SpaceContents;
+import manning.angus.harmonies.gamelogic.Tile;
 
-import java.util.Comparator;
-import java.util.List;
-import java.util.Objects;
+import java.util.*;
 
 public class HexCoord implements Comparable {
     public static final HexCoord[] NEIGHBOURS = {new HexCoord(0,-1), new HexCoord(1, -1), new HexCoord(1, 0), new HexCoord(0, 1), new HexCoord(-1, 1), new HexCoord(-1, 0)};
     private int s;
     private int y;
 
-    public HexCoord(int s, int y) {
+    public HexCoord(@JsonProperty("s") int s, @JsonProperty("y") int y) {
         this.s = s;
         this.y = y;
+    }
+
+    public HexCoord(String string) {
+        string = string.substring(1, string.length() - 1);
+        String[] splitCoord = string.split(",");
+        this.s = Integer.parseInt(splitCoord[0].strip());
+        this.y = Integer.parseInt(splitCoord[1].strip());
     }
 
     public void setS(int s) {
@@ -37,6 +48,7 @@ public class HexCoord implements Comparable {
     }
 
     @Override
+    @JsonKey
     public String toString() {
         return "(" + s + ", " + y + ")";
     }
@@ -82,7 +94,7 @@ public class HexCoord implements Comparable {
                 new HexCoord((int) Math.ceil(si), (int) Math.ceil(yi))
         );
 
-        return potentials.stream().sorted(Comparator.comparingDouble(coord -> coord.toCartesian().distance(x, y))).findFirst().get();
+        return potentials.stream().min(Comparator.comparingDouble(coord -> coord.toCartesian().distance(x, y))).get();
     }
 
 //    Rotates coordinate x degrees clockwise about the origin and round to the nearest grid space
@@ -101,5 +113,29 @@ public class HexCoord implements Comparable {
             System.out.println("Rotating " + coord + " " + i + " degrees gives " + coord.rotate(i));
         }
         System.out.println("Rotating (2,-1) 60 degrees gives " + new HexCoord(2,-1).rotate(60) + " (expected (1,1))");
+
+
+        coord = new HexCoord(-3,7);
+        ObjectMapper mapper = new ObjectMapper();
+
+        try {
+            String json = mapper.writerWithDefaultPrettyPrinter().writeValueAsString(coord);
+            System.out.println(json);
+            HexCoord readCoord = mapper.readerFor(HexCoord.class).readValue(json);
+            System.out.println(readCoord);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+
+        TypeReference<Map<HexCoord, SpaceContents>> typeRef = new TypeReference<Map<HexCoord, SpaceContents>>() {};
+        Map<HexCoord, SpaceContents> test = Map.of(new HexCoord(1,0), new SpaceContents(1, Tile.FIELD));
+        try {
+            String json = mapper.writerWithDefaultPrettyPrinter().writeValueAsString(test);
+            System.out.println(json);
+            Map<HexCoord, SpaceContents> readCoord = mapper.readerFor(typeRef).readValue(json);
+            System.out.println(readCoord);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 }

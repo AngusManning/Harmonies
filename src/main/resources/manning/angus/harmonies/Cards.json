@@ -1,6 +1,5 @@
 {"animals": [{
     "name": "Alligator",
-    "count": 3,
     "scores": [4, 9, 15],
     "pattern": {
       "centre": {
@@ -33,7 +32,6 @@
   },
   {
     "name": "ArcticFox",
-    "count": 3,
     "scores": [5, 10, 17],
     "pattern": {
       "centre": {
