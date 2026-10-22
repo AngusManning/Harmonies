@@ -6,7 +6,7 @@ import java.util.Comparator;
 import java.util.List;
 import java.util.Objects;
 
-public class HexCoord implements Comparable{
+public class HexCoord implements Comparable {
     public static final HexCoord[] NEIGHBOURS = {new HexCoord(0,-1), new HexCoord(1, -1), new HexCoord(1, 0), new HexCoord(0, 1), new HexCoord(-1, 1), new HexCoord(-1, 0)};
     private int s;
     private int y;

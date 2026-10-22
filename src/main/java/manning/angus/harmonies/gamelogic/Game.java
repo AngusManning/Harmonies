@@ -7,12 +7,12 @@ import java.util.*;
 import java.util.stream.Stream;
 
 public class Game {
-    private List<Animal> animalDeck;
-    private List<Animal> shop;
-    private List<Seat> seats;
-    private List<Tile> bag;
-    private List<List<Tile>> tilePool;
-    private int turn;
+    protected List<Animal> animalDeck;
+    protected List<Animal> shop;
+    protected List<Seat> seats;
+    protected List<Tile> bag;
+    protected List<List<Tile>> tilePool;
+    protected int turn;
 
     public Game(List<Player> players) {
         seats = new ArrayList<>(players.size());
@@ -21,19 +21,8 @@ public class Game {
             seats.add(new Seat(player, board, this));
         }
 
-        bag = new ArrayList<>();
-        bag.addAll(Stream.generate(() -> Tile.LEAVES).limit(19).toList());
-        bag.addAll(Stream.generate(() -> Tile.TRUNK).limit(21).toList());
-        bag.addAll(Stream.generate(() -> Tile.MOUNTAIN).limit(23).toList());
-        bag.addAll(Stream.generate(() -> Tile.FIELD).limit(19).toList());
-        bag.addAll(Stream.generate(() -> Tile.BUILDING).limit(15).toList());
-        bag.addAll(Stream.generate(() -> Tile.WATER).limit(23).toList());
-        Collections.shuffle(bag);
-
-        tilePool = new ArrayList<>(5);
-        for (int i = 0; i < 5; i++) {
-            pullFromBag();
-        }
+        populateBag();
+        populateTilePool();
 
         animalDeck = new ArrayList<>();
         //populate animal deck
@@ -51,7 +40,7 @@ public class Game {
         return tilePool;
     }
 
-    private boolean pullFromBag() {
+    protected boolean pullFromBag() {
         if (bag.size() < 3) {
             return false;
         }
@@ -77,7 +66,7 @@ public class Game {
         return shop;
     }
 
-    private boolean drawFromDeck() {
+    protected boolean drawFromDeck() {
         if (animalDeck.isEmpty()) {
             return false;
         }
@@ -102,5 +91,23 @@ public class Game {
 
     public Optional<Seat> getSeat(Player player) {
         return seats.stream().filter(s -> s.getPlayer() == player).findFirst();
+    }
+
+    protected void populateBag() {
+        bag = new ArrayList<>();
+        bag.addAll(Stream.generate(() -> Tile.LEAVES).limit(19).toList());
+        bag.addAll(Stream.generate(() -> Tile.TRUNK).limit(21).toList());
+        bag.addAll(Stream.generate(() -> Tile.MOUNTAIN).limit(23).toList());
+        bag.addAll(Stream.generate(() -> Tile.FIELD).limit(19).toList());
+        bag.addAll(Stream.generate(() -> Tile.BUILDING).limit(15).toList());
+        bag.addAll(Stream.generate(() -> Tile.WATER).limit(23).toList());
+        Collections.shuffle(bag);
+    }
+
+    protected void populateTilePool() {
+        tilePool = new ArrayList<>(5);
+        for (int i = 0; i < 5; i++) {
+            pullFromBag();
+        }
     }
 }
