@@ -4,15 +4,15 @@ import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
+import manning.angus.harmonies.ResourceLoader;
 
 import java.io.IOException;
 
-public class HelloApplication extends Application {
+public class TestApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("FXML/test.fxml"));
-        Scene scene = new Scene(fxmlLoader.load());
-        stage.setTitle("Hello!");
+        Scene scene = ResourceLoader.loadSceneFromFXML("FXML/test.fxml");
+        stage.setTitle("Solo game prototype");
         stage.setScene(scene);
         stage.show();
     }

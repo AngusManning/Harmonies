@@ -2,7 +2,10 @@ package manning.angus.harmonies;
 
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Scene;
 import javafx.scene.image.Image;
+import manning.angus.harmonies.application.CardEntryTool;
 import manning.angus.harmonies.gamelogic.card.Animal;
 
 import java.io.File;
@@ -30,6 +33,16 @@ public class ResourceLoader {
         try {
             InputStream resource = ResourceLoader.class.getResourceAsStream(path);
             return new Image(resource);
+        } catch (Exception e) {
+            e.printStackTrace();
+            return null;
+        }
+    }
+
+    public static Scene loadSceneFromFXML(String path) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(ResourceLoader.class.getResource(path));
+            return new Scene(fxmlLoader.load());
         } catch (Exception e) {
             e.printStackTrace();
             return null;

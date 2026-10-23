@@ -3,7 +3,6 @@ package manning.angus.harmonies.view;
 import javafx.scene.image.Image;
 import javafx.scene.paint.Color;
 import manning.angus.harmonies.ResourceLoader;
-import manning.angus.harmonies.application.HelloApplication;
 import manning.angus.harmonies.gamelogic.Tile;
 
 public class TileGraphics {

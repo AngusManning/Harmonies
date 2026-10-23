@@ -27,11 +27,8 @@ public class Game {
         populateTilePool();
 
         this.animalDeck = animalDeck;
-
-        shop = new ArrayList<>(5);
-        for (int i = 0; i < 5; i++) {
-            drawFromDeck();
-        }
+        Collections.shuffle(animalDeck);
+        populateShop();
 
         turn = 0;
         seats.get(0).startTurn();
@@ -109,6 +106,13 @@ public class Game {
         tilePool = new ArrayList<>(5);
         for (int i = 0; i < 5; i++) {
             pullFromBag();
+        }
+    }
+
+    protected void populateShop() {
+        shop = new ArrayList<>(5);
+        for (int i = 0; i < 5; i++) {
+            drawFromDeck();
         }
     }
 }
