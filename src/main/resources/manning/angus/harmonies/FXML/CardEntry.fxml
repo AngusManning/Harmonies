@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import manning.angus.harmonies.view.BoardView?>
+<?import manning.angus.harmonies.view.TileView?>
+<?import manning.angus.harmonies.view.HandView?>
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="manning.angus.harmonies.controller.CardEntryController"
+      prefHeight="400.0" prefWidth="600.0">
+    <BoardView fx:id="boardView" height="330.0" scale="63" width="290.0"/>
+    <HandView fx:id="tileMenu" tileSize="63" minHeight="70"/>
+    <HBox>
+        <Label text="Name:"/>
+        <TextField fx:id="name"/>
+    </HBox>
+    <HBox>
+        <Label text="Scores (comma separated):"/>
+        <TextField fx:id="scores"/>
+    </HBox>
+    <HBox>
+        <Label text="Art URL (leave blank for default):"/>
+        <TextField fx:id="artUrl"/>
+    </HBox>
+    <HBox>
+        <Button fx:id="add" text="Add"/>
+        <Button fx:id="clear" text="Clear"/>
+    </HBox>
+    <HBox>
+        <Label text="Save location:"/>
+        <TextField fx:id="saveLocation"/>
+    </HBox>
+    <Button fx:id="save" text="Save"/>
+</VBox>

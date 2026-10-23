@@ -71,4 +71,9 @@ public class Space {
     public boolean hasAnimal() {
         return animal.isPresent();
     }
+
+    public void clear() {
+        this.contents.clear();
+        this.animal = Optional.empty();
+    }
 }

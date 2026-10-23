@@ -11,10 +11,11 @@
         <ImageView>
             <Image preserveRatio="true" requestedWidth="500" url="@../Images/LandBoard.jpg" />
         </ImageView>
-        <BoardView fx:id="boardView" height="330.0" scale="63" width="290.0">
-         <StackPane.margin>
-            <Insets />
-         </StackPane.margin></BoardView>
+        <BoardView fx:id="boardView" height="330.0" scale="63" width="290.0"/>
+<!--         <StackPane.margin>-->
+<!--            <Insets />-->
+<!--         </StackPane.margin>-->
+<!--        </BoardView>-->
     </StackPane>
     <Label fx:id="score" text="0" />
 <!--    <ChoiceBox fx:id="tileTypes" />-->

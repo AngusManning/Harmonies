@@ -79,4 +79,10 @@ public class Board {
     public Space getSpace(HexCoord coord) {
         return board.getCell(coord);
     }
+
+    public void clear() {
+        for (Space space : board) {
+            space.clear();
+        }
+    }
 }
