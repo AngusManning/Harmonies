@@ -1,0 +1,746 @@
+[
+  {
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/ArcticFox.png",
+    "name": "ArcticFox",
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "FIELD"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 2,
+          "type": "LEAVES"
+        },
+        "(-1, 1)": {
+          "height": 2,
+          "type": "LEAVES"
+        }
+      }
+    },
+    "scores": [
+      5,
+      10,
+      17
+    ]
+  },
+  {
+    "name": "Kingfisher",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Kingfisher.png",
+    "scores": [
+      5,
+      11,
+      18
+    ],
+    "pattern": {
+      "centre": {
+        "height": 3,
+        "type": "LEAVES"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 1,
+          "type": "WATER"
+        },
+        "(-1, 1)": {
+          "height": 1,
+          "type": "WATER"
+        }
+      }
+    }
+  },
+  {
+    "name": "Boar",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Boar.png",
+    "scores": [
+      4,
+      8,
+      13
+    ],
+    "pattern": {
+      "centre": {
+        "height": 2,
+        "type": "LEAVES"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 2,
+          "type": "BUILDING"
+        }
+      }
+    }
+  },
+  {
+    "name": "Gecko",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Gecko.png",
+    "scores": [
+      5,
+      10,
+      16
+    ],
+    "pattern": {
+      "centre": {
+        "height": 2,
+        "type": "BUILDING"
+      },
+      "otherSpaces": {
+        "(-1, 1)": {
+          "height": 1,
+          "type": "FIELD"
+        },
+        "(-2, 2)": {
+          "height": 1,
+          "type": "FIELD"
+        }
+      }
+    }
+  },
+  {
+    "name": "Otter",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Otter.png",
+    "scores": [
+      5,
+      10,
+      16
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "WATER"
+      },
+      "otherSpaces": {
+        "(-1, 1)": {
+          "height": 1,
+          "type": "LEAVES"
+        },
+        "(-2, 2)": {
+          "height": 1,
+          "type": "LEAVES"
+        }
+      }
+    }
+  },
+  {
+    "name": "Squirrel",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Squirrel.png",
+    "scores": [
+      4,
+      9,
+      15
+    ],
+    "pattern": {
+      "centre": {
+        "height": 2,
+        "type": "BUILDING"
+      },
+      "otherSpaces": {
+        "(-1, 1)": {
+          "height": 3,
+          "type": "LEAVES"
+        }
+      }
+    }
+  },
+  {
+    "name": "Wolf",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Wolf.png",
+    "scores": [
+      4,
+      10,
+      16
+    ],
+    "pattern": {
+      "centre": {
+        "height": 3,
+        "type": "LEAVES"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 1,
+          "type": "FIELD"
+        },
+        "(0, 1)": {
+          "height": 1,
+          "type": "FIELD"
+        }
+      }
+    }
+  },
+  {
+    "name": "FennecFox",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/FennecFox.png",
+    "scores": [
+      4,
+      9,
+      16
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "MOUNTAIN"
+      },
+      "otherSpaces": {
+        "(0, 1)": {
+          "height": 1,
+          "type": "MOUNTAIN"
+        },
+        "(0, 2)": {
+          "height": 1,
+          "type": "FIELD"
+        }
+      }
+    }
+  },
+  {
+    "name": "Meerkat",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Meerkat.png",
+    "scores": [
+      2,
+      5,
+      9,
+      14
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "MOUNTAIN"
+      },
+      "otherSpaces": {
+        "(0, 1)": {
+          "height": 1,
+          "type": "FIELD"
+        }
+      }
+    }
+  },
+  {
+    "name": "Rabbit",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Rabbit.png",
+    "scores": [
+      5,
+      10,
+      17
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "LEAVES"
+      },
+      "otherSpaces": {
+        "(0, 1)": {
+          "height": 1,
+          "type": "LEAVES"
+        },
+        "(0, 2)": {
+          "height": 2,
+          "type": "BUILDING"
+        }
+      }
+    }
+  },
+  {
+    "name": "Alligator",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Alligator.png",
+    "scores": [
+      4,
+      9,
+      15
+    ],
+    "pattern": {
+      "centre": {
+        "height": 3,
+        "type": "LEAVES"
+      },
+      "otherSpaces": {
+        "(0, 1)": {
+          "height": 1,
+          "type": "WATER"
+        },
+        "(0, 2)": {
+          "height": 1,
+          "type": "WATER"
+        }
+      }
+    }
+  },
+  {
+    "name": "Bateleur",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Bateleur.png",
+    "scores": [
+      5,
+      11
+    ],
+    "pattern": {
+      "centre": {
+        "height": 3,
+        "type": "MOUNTAIN"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 1,
+          "type": "FIELD"
+        }
+      }
+    }
+  },
+  {
+    "name": "Llama",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Llama.png",
+    "scores": [
+      5,
+      12
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "FIELD"
+      },
+      "otherSpaces": {
+        "(0, 1)": {
+          "height": 1,
+          "type": "FIELD"
+        },
+        "(0, 2)": {
+          "height": 2,
+          "type": "MOUNTAIN"
+        }
+      }
+    }
+  },
+  {
+    "name": "Ray",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Ray.png",
+    "scores": [
+      4,
+      10,
+      16
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "WATER"
+      },
+      "otherSpaces": {
+        "(0, 1)": {
+          "height": 1,
+          "type": "MOUNTAIN"
+        },
+        "(-1, 1)": {
+          "height": 1,
+          "type": "MOUNTAIN"
+        }
+      }
+    }
+  },
+  {
+    "name": "Frog",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Frog.png",
+    "scores": [
+      2,
+      4,
+      6,
+      10,
+      15
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "WATER"
+      },
+      "otherSpaces": {
+        "(0, 1)": {
+          "height": 1,
+          "type": "LEAVES"
+        }
+      }
+    }
+  },
+  {
+    "name": "Bear",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Bear.png",
+    "scores": [
+      5,
+      11
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "LEAVES"
+      },
+      "otherSpaces": {
+        "(-1, 0)": {
+          "height": 2,
+          "type": "MOUNTAIN"
+        },
+        "(-1, 1)": {
+          "height": 2,
+          "type": "MOUNTAIN"
+        }
+      }
+    }
+  },
+  {
+    "name": "Racoon",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Racoon.png",
+    "scores": [
+      6,
+      12
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "FIELD"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 1,
+          "type": "WATER"
+        },
+        "(0, 1)": {
+          "height": 1,
+          "type": "WATER"
+        },
+        "(-1, 1)": {
+          "height": 1,
+          "type": "WATER"
+        }
+      }
+    }
+  },
+  {
+    "name": "Hedgehog",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Hedgehog.png",
+    "scores": [
+      5,
+      12
+    ],
+    "pattern": {
+      "centre": {
+        "height": 2,
+        "type": "BUILDING"
+      },
+      "otherSpaces": {
+        "(0, 1)": {
+          "height": 2,
+          "type": "LEAVES"
+        },
+        "(-1, 1)": {
+          "height": 2,
+          "type": "LEAVES"
+        }
+      }
+    }
+  },
+  {
+    "name": "Peacock",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Peacock.png",
+    "scores": [
+      5,
+      10,
+      17
+    ],
+    "pattern": {
+      "centre": {
+        "height": 2,
+        "type": "BUILDING"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 1,
+          "type": "WATER"
+        },
+        "(-1, 1)": {
+          "height": 1,
+          "type": "WATER"
+        }
+      }
+    }
+  },
+  {
+    "name": "Macaque",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Macaque.png",
+    "scores": [
+      5,
+      11
+    ],
+    "pattern": {
+      "centre": {
+        "height": 2,
+        "type": "MOUNTAIN"
+      },
+      "otherSpaces": {
+        "(-1, 0)": {
+          "height": 1,
+          "type": "WATER"
+        },
+        "(-1, 1)": {
+          "height": 1,
+          "type": "WATER"
+        }
+      }
+    }
+  },
+  {
+    "name": "Penguin",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Penguin.png",
+    "scores": [
+      4,
+      10,
+      16
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "MOUNTAIN"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 1,
+          "type": "WATER"
+        },
+        "(-1, 1)": {
+          "height": 1,
+          "type": "WATER"
+        }
+      }
+    }
+  },
+  {
+    "name": "Macaw",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Macaw.png",
+    "scores": [
+      4,
+      9,
+      14
+    ],
+    "pattern": {
+      "centre": {
+        "height": 2,
+        "type": "LEAVES"
+      },
+      "otherSpaces": {
+        "(-1, 0)": {
+          "height": 1,
+          "type": "WATER"
+        },
+        "(-1, 1)": {
+          "height": 1,
+          "type": "WATER"
+        }
+      }
+    }
+  },
+  {
+    "name": "Bat",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Bat.png",
+    "scores": [
+      3,
+      6,
+      10,
+      15
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "MOUNTAIN"
+      },
+      "otherSpaces": {
+        "(-1, 1)": {
+          "height": 3,
+          "type": "LEAVES"
+        }
+      }
+    }
+  },
+  {
+    "name": "Dormouse",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Dormouse.png",
+    "scores": [
+      5,
+      10,
+      17
+    ],
+    "pattern": {
+      "centre": {
+        "height": 2,
+        "type": "BUILDING"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 1,
+          "type": "FIELD"
+        },
+        "(-1, 1)": {
+          "height": 1,
+          "type": "FIELD"
+        }
+      }
+    }
+  },
+  {
+    "name": "Bumblebee",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Bumblebee.png",
+    "scores": [
+      8,
+      18
+    ],
+    "pattern": {
+      "centre": {
+        "height": 2,
+        "type": "LEAVES"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 1,
+          "type": "FIELD"
+        },
+        "(0, 1)": {
+          "height": 1,
+          "type": "FIELD"
+        },
+        "(-1, 1)": {
+          "height": 1,
+          "type": "FIELD"
+        }
+      }
+    }
+  },
+  {
+    "name": "Crow",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Crow.png",
+    "scores": [
+      4,
+      9
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "FIELD"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 2,
+          "type": "BUILDING"
+        },
+        "(-1, 1)": {
+          "height": 2,
+          "type": "BUILDING"
+        }
+      }
+    }
+  },
+  {
+    "name": "Fish",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Fish.png",
+    "scores": [
+      3,
+      6,
+      10,
+      16
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "WATER"
+      },
+      "otherSpaces": {
+        "(-1, 1)": {
+          "height": 3,
+          "type": "MOUNTAIN"
+        }
+      }
+    }
+  },
+  {
+    "name": "Koala",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Koala.png",
+    "scores": [
+      3,
+      6,
+      10,
+      15
+    ],
+    "pattern": {
+      "centre": {
+        "height": 2,
+        "type": "LEAVES"
+      },
+      "otherSpaces": {
+        "(0, 1)": {
+          "height": 1,
+          "type": "LEAVES"
+        }
+      }
+    }
+  },
+  {
+    "name": "Ladybird",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Ladybird.png",
+    "scores": [
+      2,
+      5,
+      8,
+      12,
+      17
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "FIELD"
+      },
+      "otherSpaces": {
+        "(-1, 1)": {
+          "height": 1,
+          "type": "LEAVES"
+        }
+      }
+    }
+  },
+  {
+    "name": "Flamingo",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Flamingo.png",
+    "scores": [
+      4,
+      10,
+      16
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "WATER"
+      },
+      "otherSpaces": {
+        "(-1, 0)": {
+          "height": 1,
+          "type": "FIELD"
+        },
+        "(-1, 1)": {
+          "height": 1,
+          "type": "FIELD"
+        }
+      }
+    }
+  },
+  {
+    "name": "Duck",
+    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Duck.png",
+    "scores": [
+      2,
+      4,
+      8,
+      13
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "WATER"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 2,
+          "type": "BUILDING"
+        }
+      }
+    }
+  }
+]

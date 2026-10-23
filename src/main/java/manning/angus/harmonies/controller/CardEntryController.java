@@ -19,6 +19,7 @@ import manning.angus.harmonies.gamelogic.hexgrid.HexGridIterator;
 import manning.angus.harmonies.view.BoardView;
 import manning.angus.harmonies.view.HandView;
 
+import java.io.File;
 import java.net.URI;
 import java.net.URISyntaxException;
 import java.util.*;
@@ -38,6 +39,10 @@ public class CardEntryController {
     public Button add;
     @FXML
     public Button clear;
+    @FXML
+    public TextField saveLocation;
+    @FXML
+    public Button save;
 
     private DynamicHexGrid<Space> patternInput;
     private List<Animal> animals;
@@ -72,8 +77,9 @@ public class CardEntryController {
 
         tileMenu.setHand(List.of(Tile.TRUNK, Tile.LEAVES, Tile.MOUNTAIN, Tile.FIELD, Tile.BUILDING, Tile.WATER));
 
-        add.setOnAction(this::addAnimal);
+        add.setOnAction((e) -> {this.addAnimal();});
         clear.setOnAction((e) -> {this.clear();});
+        save.setOnAction((e) -> {this.save();});
     }
 
     private Optional<TilePattern> getPattern() {
@@ -109,7 +115,7 @@ public class CardEntryController {
         return Optional.of(scores);
     }
 
-    private void addAnimal(ActionEvent actionEvent) {
+    private void addAnimal() {
         if (name.getText().isEmpty()) {
             System.out.println("No name");
             return;
@@ -168,5 +174,22 @@ public class CardEntryController {
         name.clear();
         scores.clear();
         artUrl.clear();
+    }
+
+    private void save() {
+        try {
+            URI saveUrl = new URI(saveLocation.getText());
+            System.out.println("Valid save URL");
+        } catch (URISyntaxException e) {
+            e.printStackTrace();
+        }
+        File file = new File(saveLocation.getText());
+        ObjectMapper mapper = new ObjectMapper();
+        try {
+            mapper.writeValue(file, animals);
+            System.out.println("Saved animals");
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 }

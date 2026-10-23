@@ -4,17 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Cards now serializable">
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/CardEntryTool.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/CardEntryController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/CardEntry.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Board.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Board.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Space.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Space.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/BoardView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/BoardView.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/test.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/test.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/manning/angus/harmonies/HexCoordTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/manning/angus/harmonies/HexCoordTest.java" afterDir="false" />
+    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Started implementation of card entry tool">
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/CardEntryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/CardEntryController.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -334,7 +325,15 @@
       <option name="project" value="LOCAL" />
       <updated>1792686268073</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Started implementation of card entry tool">
+      <option name="closed" value="true" />
+      <created>1792758901485</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1792758901485</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -347,7 +346,8 @@
     <MESSAGE value="Hand tile selection works" />
     <MESSAGE value="Card logic implemented" />
     <MESSAGE value="Cards now serializable" />
-    <option name="LAST_COMMIT_MESSAGE" value="Cards now serializable" />
+    <MESSAGE value="Started implementation of card entry tool" />
+    <option name="LAST_COMMIT_MESSAGE" value="Started implementation of card entry tool" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
