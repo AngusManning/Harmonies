@@ -1,5 +1,6 @@
 package manning.angus.harmonies.gamelogic;
 
+import manning.angus.harmonies.gamelogic.card.Animal;
 import manning.angus.harmonies.gamelogic.scoring.DefautScoringRules;
 
 import java.util.ArrayList;
@@ -7,8 +8,8 @@ import java.util.List;
 import java.util.stream.Stream;
 
 public class SoloGame extends Game {
-    public SoloGame(Player player) {
-        super(List.of(player));
+    public SoloGame(Player player, List<Animal> animalDeck) {
+        super(List.of(player), animalDeck);
     }
 
     @Override

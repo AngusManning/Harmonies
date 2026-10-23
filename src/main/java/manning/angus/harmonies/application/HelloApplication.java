@@ -1,10 +1,9 @@
-package manning.angus.harmonies;
+package manning.angus.harmonies.application;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
-import manning.angus.harmonies.gamelogic.Seat;
 
 import java.io.IOException;
 

@@ -1,9 +1,10 @@
-package manning.angus.harmonies;
+package manning.angus.harmonies.application;
 
 import manning.angus.harmonies.gamelogic.*;
 import manning.angus.harmonies.gamelogic.card.Animal;
 import manning.angus.harmonies.gamelogic.scoring.DefautScoringRules;
 import manning.angus.harmonies.gamelogic.hexgrid.HexCoord;
+import manning.angus.harmonies.ResourceLoader;
 import manning.angus.harmonies.view.TileGraphics;
 
 import java.util.List;
@@ -12,10 +13,9 @@ import java.util.Map;
 public class Test {
     public static void main(String[] args) {
         Player player = new Player("Angus");
-        Game game = new Game(List.of(player));
+        List<Animal> animalDeck = ResourceLoader.getDefaultAnimalDeck();
+        Game game = new Game(List.of(player), List.of());
         game.getSeat(player);
-
-        TileGraphics.getImage(Tile.FIELD);
 
         Board board = new Board(5 , 5, DefautScoringRules.RIVER);
         board.playTile(Tile.FIELD, new HexCoord(0, 0));
@@ -87,5 +87,6 @@ public class Test {
         System.out.println("Place animal on (2,2): " + animal.canPlace(new HexCoord(2,2), board.getGrid()) + " (No)");
         System.out.println("Place animal on (0,1): " + animal.canPlace(new HexCoord(0,1), board.getGrid()) + " (No)");
         System.out.println("Place animal on (-1,1): " + animal.canPlace(new HexCoord(-1,1), board.getGrid()) + " (No)");
+
     }
 }

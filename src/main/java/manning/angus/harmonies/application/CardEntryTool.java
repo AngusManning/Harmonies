@@ -1,4 +1,4 @@
-package manning.angus.harmonies;
+package manning.angus.harmonies.application;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
@@ -12,7 +12,7 @@ public class CardEntryTool extends Application {
     public void start(Stage stage) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(CardEntryTool.class.getResource("FXML/CardEntry.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
-        stage.setTitle("Hello!");
+        stage.setTitle("Harmonies card entry tool");
         stage.setScene(scene);
         stage.show();
     }

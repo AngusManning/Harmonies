@@ -1,20 +1,16 @@
 package manning.angus.harmonies.controller;
 
 import javafx.fxml.FXML;
-import javafx.scene.control.ChoiceBox;
 import javafx.scene.control.Label;
-import javafx.scene.input.MouseEvent;
 import javafx.scene.text.Font;
-import javafx.util.Pair;
 import manning.angus.harmonies.gamelogic.*;
+import manning.angus.harmonies.gamelogic.card.Animal;
 import manning.angus.harmonies.gamelogic.hexgrid.HexCoord;
-import manning.angus.harmonies.gamelogic.scoring.DefautScoringRules;
+import manning.angus.harmonies.ResourceLoader;
 import manning.angus.harmonies.view.BoardView;
 import manning.angus.harmonies.view.HandView;
 
-import java.util.Arrays;
 import java.util.List;
-import java.util.Queue;
 
 public class TestController {
     @FXML
@@ -39,7 +35,8 @@ public class TestController {
     @FXML
     private void initialize() {
         player = new Player("test");
-        game = new SoloGame(player);
+        List<Animal> animalDeck = ResourceLoader.getDefaultAnimalDeck();
+        game = new SoloGame(player, animalDeck);
         seat = game.getSeat(player).get();
 
 //        tileTypes.getItems().addAll(List.of(Tile.TRUNK, Tile.LEAVES, Tile.MOUNTAIN, Tile.FIELD, Tile.BUILDING, Tile.WATER));

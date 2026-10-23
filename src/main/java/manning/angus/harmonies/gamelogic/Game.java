@@ -1,5 +1,7 @@
 package manning.angus.harmonies.gamelogic;
 
+import com.fasterxml.jackson.core.type.TypeReference;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import manning.angus.harmonies.gamelogic.card.Animal;
 import manning.angus.harmonies.gamelogic.scoring.DefautScoringRules;
 
@@ -14,7 +16,7 @@ public class Game {
     protected List<List<Tile>> tilePool;
     protected int turn;
 
-    public Game(List<Player> players) {
+    public Game(List<Player> players, List<Animal> animalDeck) {
         seats = new ArrayList<>(players.size());
         for (Player player : players) {
             Board board = new Board(5, 5, DefautScoringRules.RIVER);
@@ -24,8 +26,7 @@ public class Game {
         populateBag();
         populateTilePool();
 
-        animalDeck = new ArrayList<>();
-        //populate animal deck
+        this.animalDeck = animalDeck;
 
         shop = new ArrayList<>(5);
         for (int i = 0; i < 5; i++) {

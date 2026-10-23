@@ -113,7 +113,7 @@
                         <!-- Default configuration for running with: mvn clean javafx:run -->
                         <id>default-cli</id>
                         <configuration>
-                            <mainClass>manning.angus.harmonies/manning.angus.harmonies.HelloApplication</mainClass>
+                            <mainClass>manning.angus.harmonies/manning.angus.harmonies.application.HelloApplication</mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
                             <jlinkImageName>app</jlinkImageName>
@@ -129,7 +129,7 @@
                             <options>
                                 <option>-agentlib:jdwp=transport=dt_socket,server=n,address=localhost:8000,suspend=y</option>
                             </options>
-                            <mainClass>manning.angus.harmonies/manning.angus.harmonies.HelloApplication</mainClass>
+                            <mainClass>manning.angus.harmonies/manning.angus.harmonies.application.HelloApplication</mainClass>
                         </configuration>
                     </execution>
                 </executions>

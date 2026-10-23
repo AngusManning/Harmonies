@@ -3,8 +3,6 @@ module manning.angus.harmonies {
     requires javafx.fxml;
     requires com.fasterxml.jackson.databind;
 
-    exports manning.angus.harmonies;
-    opens manning.angus.harmonies to javafx.fxml;
     exports manning.angus.harmonies.gamelogic;
     opens manning.angus.harmonies.gamelogic to javafx.fxml, com.fasterxml.jackson.databind;
     exports manning.angus.harmonies.gamelogic.hexgrid;
@@ -17,4 +15,6 @@ module manning.angus.harmonies {
     opens manning.angus.harmonies.controller to javafx.fxml;
     exports manning.angus.harmonies.view to javafx.fxml;
     opens manning.angus.harmonies.view to javafx.fxml;
+    exports manning.angus.harmonies.application;
+    opens manning.angus.harmonies.application to javafx.fxml;
 }

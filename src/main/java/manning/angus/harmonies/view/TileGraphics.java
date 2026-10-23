@@ -2,8 +2,8 @@ package manning.angus.harmonies.view;
 
 import javafx.scene.image.Image;
 import javafx.scene.paint.Color;
-import javafx.scene.paint.Paint;
-import manning.angus.harmonies.HelloApplication;
+import manning.angus.harmonies.ResourceLoader;
+import manning.angus.harmonies.application.HelloApplication;
 import manning.angus.harmonies.gamelogic.Tile;
 
 public class TileGraphics {
@@ -27,6 +27,6 @@ public class TileGraphics {
             case MOUNTAIN -> "Images/Tiles/Mountain.png";
             case BUILDING -> "Images/Tiles/Building.png";
         };
-        return new Image(HelloApplication.class.getResourceAsStream(url));
+        return ResourceLoader.loadImage(url);
     }
 }

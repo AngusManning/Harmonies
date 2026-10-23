@@ -4,8 +4,20 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Started implementation of card entry tool">
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/CardEntryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/CardEntryController.java" afterDir="false" />
+    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Card entry tool works, entered all card data">
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/ResourceLoader.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/CardEntryTool.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/application/CardEntryTool.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/HelloApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/application/HelloApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/application/Test.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Game.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Game.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/SoloGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/SoloGame.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileGraphics.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileGraphics.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/Cards.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/animals.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/json/Animals.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -74,18 +86,22 @@
       <recent name="C:\Users\The Manics\Documents\Angu's stuff\Personal coding projects\java\Harmonies\src\main\resources\manning\angus\harmonies\Images\Tiles" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\The Manics\Work\Personal\Harmonies\src\main\resources\manning\angus\harmonies\json" />
+      <recent name="C:\Users\The Manics\Work\Personal\Harmonies\src\main\resources\manning\angus\harmonies" />
+      <recent name="C:\Users\The Manics\Work\Personal\Harmonies\src\main\resources" />
       <recent name="C:\Users\The Manics\Documents\Angu's stuff\Personal coding projects\java\Harmonies\src\main\resources\manning\angus\harmonies\FXML" />
       <recent name="C:\Users\The Manics\Documents\Angu's stuff\Personal coding projects\java\Harmonies\src\main\java\manning\angus\harmonies\gameLogic\Utils" />
     </key>
     <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
       <recent name="manning.angus.harmonies" />
+      <recent name="manning.angus.harmonies.applications" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="manning.angus.harmonies" />
       <recent name="manning.angus.harmonies.gameLogic" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Card Entry">
+  <component name="RunManager" selected="Application.Test">
     <configuration name="Animal" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="manning.angus.harmonies.gamelogic.card.Animal" />
       <module name="Harmonies" />
@@ -100,7 +116,7 @@
       </method>
     </configuration>
     <configuration name="Card Entry" type="Application" factoryName="Application">
-      <option name="MAIN_CLASS_NAME" value="manning.angus.harmonies.CardEntryTool" />
+      <option name="MAIN_CLASS_NAME" value="manning.angus.harmonies.application.CardEntryTool" />
       <module name="Harmonies" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -120,7 +136,7 @@
       </method>
     </configuration>
     <configuration name="Test" type="Application" factoryName="Application">
-      <option name="MAIN_CLASS_NAME" value="manning.angus.harmonies.Test" />
+      <option name="MAIN_CLASS_NAME" value="manning.angus.harmonies.application.Test" />
       <module name="Harmonies" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -153,7 +169,7 @@
       <module name="Harmonies" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="manning.angus.harmonies.*" />
+          <option name="PATTERN" value="manning.angus.harmonies.application.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -333,7 +349,15 @@
       <option name="project" value="LOCAL" />
       <updated>1792758901485</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="Card entry tool works, entered all card data">
+      <option name="closed" value="true" />
+      <created>1792763227140</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1792763227141</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -347,7 +371,8 @@
     <MESSAGE value="Card logic implemented" />
     <MESSAGE value="Cards now serializable" />
     <MESSAGE value="Started implementation of card entry tool" />
-    <option name="LAST_COMMIT_MESSAGE" value="Started implementation of card entry tool" />
+    <MESSAGE value="Card entry tool works, entered all card data" />
+    <option name="LAST_COMMIT_MESSAGE" value="Card entry tool works, entered all card data" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -356,11 +381,6 @@
           <properties class="java.lang.NullPointerException" package="java.lang" />
           <option name="timeStamp" value="5" />
         </breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/manning/angus/harmonies/Test.java</url>
-          <line>73</line>
-          <option name="timeStamp" value="11" />
-        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
     <watches-manager>
