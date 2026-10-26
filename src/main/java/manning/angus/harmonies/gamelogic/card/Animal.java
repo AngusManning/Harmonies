@@ -15,47 +15,24 @@ import java.util.Arrays;
 import java.util.Map;
 
 public class Animal extends Card {
-    private final int total;
-    private int played;
     private final int[] scores;
 
     public Animal(@JsonProperty("name") String name, @JsonProperty("artUrl") URI artUrl, @JsonProperty("scores") int[] scores, @JsonProperty("pattern") TilePattern pattern) {
         super(name, artUrl, pattern);
-        total = scores.length;
-        played = 0;
+        remainingCubes.set(scores.length);
         this.scores = scores;
     }
 
     public Animal(String name, int[] scores, TilePattern pattern) {
-        super(name, URI.create("resources/manning/angus/harmonies/Images/Cards/" + name + ".png"), pattern);
-        total = scores.length;
-        played = 0;
-        this.scores = scores;
-    }
-
-    @Override
-    @JsonIgnore
-    public boolean isCompleted() {
-        return total == played;
+        this(name, URI.create("Cards/" + name + ".png"), scores, pattern);
     }
 
     @Override
     public Integer score(HexGrid<Space> board) {
-        if (played == 0) {
+        if (remainingCubes.get() == scores.length) {
             return 0;
         }
-        return scores[played - 1];
-    }
-
-    @Override
-    public boolean canPlace(HexCoord target, HexGrid<Space> board) {
-        return super.canPlace(target, board) && (played < total);
-    }
-
-    @Override
-    public void place(HexCoord target, HexGrid<Space> board) {
-        super.place(target, board);
-        played += 1;
+        return scores[scores.length - remainingCubes.get() - 1];
     }
 
     public int[] getScores() {

@@ -4,14 +4,25 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Added resource loader class to easily load resources from the classpath">
+    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Added method to load FXML via the resource loader">
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/CardView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/Images/Cards/Alligator.jpg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/ResourceLoader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/ResourceLoader.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/application/CardEntryTool.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/application/CardEntryTool.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/application/HelloApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/application/TestApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/application/TestApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/application/TestApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Board.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Board.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Game.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Game.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Seat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Seat.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/SoloGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/SoloGame.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Space.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/Space.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Animal.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Animal.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Card.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Card.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Spirit.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/gamelogic/card/Spirit.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileGraphics.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileGraphics.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/test.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/test.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/json/Animals.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/json/Animals.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,29 +65,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
-    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
-    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
-    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/The Manics/Work/Personal/Snapper&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15722656&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.43039444&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.archetype.catalogs&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/The Manics/Work/Personal/Harmonies/src/main/resources/manning/angus/harmonies/Images/Cards",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.15722656",
+    "project.structure.side.proportion": "0.43039444",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.archetype.catalogs"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="manning.angus.harmonies.gameLogic" />
       <recent name="manning.angus.harmonies" />
     </key>
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\The Manics\Work\Personal\Harmonies\src\main\resources\manning\angus\harmonies\Images\Cards" />
       <recent name="C:\Users\The Manics\Documents\Angu's stuff\Personal coding projects\java\Harmonies\src\main\resources\manning\angus\harmonies\Images\Tiles" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
@@ -359,8 +371,27 @@
       <option name="project" value="LOCAL" />
       <updated>1792769108018</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="Added method to load FXML via the resource loader">
+      <option name="closed" value="true" />
+      <created>1792770473190</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1792770473190</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Started implementing game logic for landscapes" />
@@ -375,7 +406,8 @@
     <MESSAGE value="Started implementation of card entry tool" />
     <MESSAGE value="Card entry tool works, entered all card data" />
     <MESSAGE value="Added resource loader class to easily load resources from the classpath" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added resource loader class to easily load resources from the classpath" />
+    <MESSAGE value="Added method to load FXML via the resource loader" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added method to load FXML via the resource loader" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -386,13 +418,8 @@
         </breakpoint>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java</url>
-          <line>37</line>
+          <line>42</line>
           <option name="timeStamp" value="22" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/manning/angus/harmonies/application/TestApplication.java</url>
-          <line>13</line>
-          <option name="timeStamp" value="25" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

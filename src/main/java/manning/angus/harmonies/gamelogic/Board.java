@@ -66,7 +66,7 @@ public class Board {
     public void placeAnimal(Animal animal, HexCoord position) {
         if (animal.canPlace(position, board)) {
             Space target = board.getCell(position);
-            target.placeAnimal(animal.getName());
+            target.placeCube(animal.getName());
         } else {
             throw new RuntimeException("Tried to place a " + animal.getName() + " on an invalid tile at " + position);
         }

@@ -32,8 +32,8 @@ public class Space {
         };
     }
 
-    public void placeAnimal(String animal) {
-        if (hasAnimal()) {
+    public void placeCube(String animal) {
+        if (hasCube()) {
             throw new RuntimeException("Tried to place a " + animal + " on a tile with a " + this.animal);
         } else {
             this.animal = Optional.of(animal);
@@ -68,7 +68,7 @@ public class Space {
         return contents.isEmpty();
     }
 
-    public boolean hasAnimal() {
+    public boolean hasCube() {
         return animal.isPresent();
     }
 

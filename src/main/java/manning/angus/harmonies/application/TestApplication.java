@@ -7,11 +7,12 @@ import javafx.stage.Stage;
 import manning.angus.harmonies.ResourceLoader;
 
 import java.io.IOException;
+import java.net.URI;
 
 public class TestApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        Scene scene = ResourceLoader.loadSceneFromFXML("FXML/test.fxml");
+        Scene scene = ResourceLoader.loadSceneFromFXML(URI.create("test.fxml"));
         stage.setTitle("Solo game prototype");
         stage.setScene(scene);
         stage.show();

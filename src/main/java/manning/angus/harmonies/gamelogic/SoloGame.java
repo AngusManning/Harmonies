@@ -1,5 +1,6 @@
 package manning.angus.harmonies.gamelogic;
 
+import javafx.collections.FXCollections;
 import manning.angus.harmonies.gamelogic.card.Animal;
 import manning.angus.harmonies.gamelogic.scoring.DefautScoringRules;
 
@@ -27,7 +28,7 @@ public class SoloGame extends Game {
 
     @Override
     protected void populateTilePool() {
-        tilePool = new ArrayList<>(3);
+        tilePool = FXCollections.observableArrayList();
         for (int i = 0; i < 3; i++) {
             pullFromBag();
         }

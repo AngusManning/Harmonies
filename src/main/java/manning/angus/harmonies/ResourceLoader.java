@@ -29,9 +29,10 @@ public class ResourceLoader {
         }
     }
 
-    public static Image loadImage(String path) {
+    public static Image loadImage(URI path) {
         try {
-            InputStream resource = ResourceLoader.class.getResourceAsStream(path);
+            System.out.println("Loading: Images/" + path);
+            InputStream resource = ResourceLoader.class.getResourceAsStream("Images/" + path);
             return new Image(resource);
         } catch (Exception e) {
             e.printStackTrace();
@@ -39,9 +40,10 @@ public class ResourceLoader {
         }
     }
 
-    public static Scene loadSceneFromFXML(String path) {
+    public static Scene loadSceneFromFXML(URI path) {
         try {
-            FXMLLoader fxmlLoader = new FXMLLoader(ResourceLoader.class.getResource(path));
+            System.out.println("Loading: FXML/" + path);
+            FXMLLoader fxmlLoader = new FXMLLoader(ResourceLoader.class.getResource("FXML/" + path));
             return new Scene(fxmlLoader.load());
         } catch (Exception e) {
             e.printStackTrace();

@@ -5,6 +5,8 @@ import javafx.scene.paint.Color;
 import manning.angus.harmonies.ResourceLoader;
 import manning.angus.harmonies.gamelogic.Tile;
 
+import java.net.URI;
+
 public class TileGraphics {
     public static Color getColor(Tile tile) {
         return switch (tile) {
@@ -18,14 +20,14 @@ public class TileGraphics {
     }
 
     public static Image getImage(Tile tile) {
-        String url = switch (tile) {
-            case WATER -> "Images/Tiles/Water.png";
-            case TRUNK -> "Images/Tiles/Trunk.png";
-            case LEAVES -> "Images/Tiles/Leaves.png";
-            case FIELD -> "Images/Tiles/Field.png";
-            case MOUNTAIN -> "Images/Tiles/Mountain.png";
-            case BUILDING -> "Images/Tiles/Building.png";
+        String path = switch (tile) {
+            case WATER -> "Tiles/Water.png";
+            case TRUNK -> "Tiles/Trunk.png";
+            case LEAVES -> "Tiles/Leaves.png";
+            case FIELD -> "Tiles/Field.png";
+            case MOUNTAIN -> "Tiles/Mountain.png";
+            case BUILDING -> "Tiles/Building.png";
         };
-        return ResourceLoader.loadImage(url);
+        return ResourceLoader.loadImage(URI.create(path));
     }
 }

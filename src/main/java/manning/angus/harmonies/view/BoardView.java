@@ -53,22 +53,27 @@ public class BoardView extends Canvas {
         gc.setFont(new Font("Comic Sans MS", 20));
         HexGridIterator<Space> iterator = board.iterator();
         while (iterator.hasNext()) {
-            Pair<HexCoord, Space> space = iterator.nextKV();
-            Point2D spaceLoc = space.getKey().toCartesian();
+            HexCoord coord = iterator.nextCoord();
+            Space space = board.getCell(coord);
+            Point2D spaceLoc = coord.toCartesian();
             spaceLoc = spaceLoc.multiply(scale);
             spaceLoc = spaceLoc.add(origin);
             if (backgroundFill != null) {
                 gc.setFill(backgroundFill);
                 gc.fillOval(spaceLoc.getX(), spaceLoc.getY(), scale, scale);
             }
-            if (!space.getValue().isEmpty()) {
-                SpaceContents contents = space.getValue().getContents();
+            if (!space.isEmpty()) {
+                SpaceContents contents = space.getContents();
                 gc.save();
                 gc.setTransform(new Affine(new Rotate(getPseudoRandomAngle(spaceLoc), spaceLoc.getX() + scale * 0.5, spaceLoc.getY() + scale * 0.5)));
 //                gc.drawImage(TileGraphics.getImage(contents.getType()), spaceLoc.getX() + scale * 0.1, spaceLoc.getY() + scale * 0.1, scale * 0.8, scale * 0.8);
                 gc.setFill(TileGraphics.getColor(contents.getType()));
                 gc.fillOval(spaceLoc.getX() + scale * 0.1, spaceLoc.getY() + scale * 0.1, scale * 0.8, scale * 0.8);
                 gc.restore();
+                if (space.hasCube()) {
+                    gc.setFill(Color.BROWN);
+                    gc.fillRect(spaceLoc.getX() + scale * 0.3, spaceLoc.getY() + scale * 0.3, scale * 0.4, scale * 0.4);
+                }
                 gc.setFill(Color.BLACK);
                 gc.fillText(Integer.toString(contents.getHeight()), spaceLoc.getX() + scale * 0.4, spaceLoc.getY() + scale * 0.6);
             }

@@ -8,22 +8,20 @@ import manning.angus.harmonies.gamelogic.scoring.ScoringRule;
 import java.net.URI;
 
 public class Spirit extends Card {
-    private boolean played;
     private final ScoringRule scoringRule;
 
     public Spirit(String name, ScoringRule scoringRule, TilePattern pattern) {
-        super(name, URI.create("resources/manning/angus/harmonies/Images/Cards" + name + ".png"), pattern);
+        super(name, URI.create("Cards" + name + ".png"), pattern);
         this.scoringRule = scoringRule;
-        played = false;
-    }
-
-    @Override
-    public boolean isCompleted() {
-        return played;
+        remainingCubes.set(1);
     }
 
     @Override
     public Integer score(HexGrid<Space> board) {
-        return scoringRule.score(board);
+        if (isCompleted()) {
+            return scoringRule.score(board);
+        } else {
+            return 0;
+        }
     }
 }

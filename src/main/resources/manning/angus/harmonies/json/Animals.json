@@ -1,6 +1,6 @@
 [
   {
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/ArcticFox.png",
+    "artUrl": "Cards/ArcticFox.png",
     "name": "ArcticFox",
     "pattern": {
       "centre": {
@@ -26,7 +26,7 @@
   },
   {
     "name": "Kingfisher",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Kingfisher.png",
+    "artUrl": "Cards/Kingfisher.png",
     "scores": [
       5,
       11,
@@ -51,7 +51,7 @@
   },
   {
     "name": "Boar",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Boar.png",
+    "artUrl": "Cards/Boar.png",
     "scores": [
       4,
       8,
@@ -72,7 +72,7 @@
   },
   {
     "name": "Gecko",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Gecko.png",
+    "artUrl": "Cards/Gecko.png",
     "scores": [
       5,
       10,
@@ -97,7 +97,7 @@
   },
   {
     "name": "Otter",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Otter.png",
+    "artUrl": "Cards/Otter.png",
     "scores": [
       5,
       10,
@@ -122,7 +122,7 @@
   },
   {
     "name": "Squirrel",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Squirrel.png",
+    "artUrl": "Cards/Squirrel.png",
     "scores": [
       4,
       9,
@@ -143,7 +143,7 @@
   },
   {
     "name": "Wolf",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Wolf.png",
+    "artUrl": "Cards/Wolf.png",
     "scores": [
       4,
       10,
@@ -168,7 +168,7 @@
   },
   {
     "name": "FennecFox",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/FennecFox.png",
+    "artUrl": "Cards/FennecFox.png",
     "scores": [
       4,
       9,
@@ -193,7 +193,7 @@
   },
   {
     "name": "Meerkat",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Meerkat.png",
+    "artUrl": "Cards/Meerkat.png",
     "scores": [
       2,
       5,
@@ -215,7 +215,7 @@
   },
   {
     "name": "Rabbit",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Rabbit.png",
+    "artUrl": "Cards/Rabbit.png",
     "scores": [
       5,
       10,
@@ -240,7 +240,7 @@
   },
   {
     "name": "Alligator",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Alligator.png",
+    "artUrl": "Cards/Alligator.jpg",
     "scores": [
       4,
       9,
@@ -248,8 +248,8 @@
     ],
     "pattern": {
       "centre": {
-        "height": 3,
-        "type": "LEAVES"
+        "height": 1,
+        "type": "WATER"
       },
       "otherSpaces": {
         "(0, 1)": {
@@ -257,15 +257,15 @@
           "type": "WATER"
         },
         "(0, 2)": {
-          "height": 1,
-          "type": "WATER"
+          "height": 3,
+          "type": "LEAVES"
         }
       }
     }
   },
   {
     "name": "Bateleur",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Bateleur.png",
+    "artUrl": "Cards/Bateleur.png",
     "scores": [
       5,
       11
@@ -285,7 +285,7 @@
   },
   {
     "name": "Llama",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Llama.png",
+    "artUrl": "Cards/Llama.png",
     "scores": [
       5,
       12
@@ -309,7 +309,7 @@
   },
   {
     "name": "Ray",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Ray.png",
+    "artUrl": "Cards/Ray.png",
     "scores": [
       4,
       10,
@@ -334,7 +334,7 @@
   },
   {
     "name": "Frog",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Frog.png",
+    "artUrl": "Cards/Frog.png",
     "scores": [
       2,
       4,
@@ -357,7 +357,7 @@
   },
   {
     "name": "Bear",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Bear.png",
+    "artUrl": "Cards/Bear.png",
     "scores": [
       5,
       11
@@ -381,7 +381,7 @@
   },
   {
     "name": "Racoon",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Racoon.png",
+    "artUrl": "Cards/Racoon.png",
     "scores": [
       6,
       12
@@ -409,7 +409,7 @@
   },
   {
     "name": "Hedgehog",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Hedgehog.png",
+    "artUrl": "Cards/Hedgehog.png",
     "scores": [
       5,
       12
@@ -433,7 +433,7 @@
   },
   {
     "name": "Peacock",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Peacock.png",
+    "artUrl": "Cards/Peacock.png",
     "scores": [
       5,
       10,
@@ -458,7 +458,7 @@
   },
   {
     "name": "Macaque",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Macaque.png",
+    "artUrl": "Cards/Macaque.png",
     "scores": [
       5,
       11
@@ -482,7 +482,7 @@
   },
   {
     "name": "Penguin",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Penguin.png",
+    "artUrl": "Cards/Penguin.png",
     "scores": [
       4,
       10,
@@ -507,7 +507,7 @@
   },
   {
     "name": "Macaw",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Macaw.png",
+    "artUrl": "Cards/Macaw.png",
     "scores": [
       4,
       9,
@@ -532,7 +532,7 @@
   },
   {
     "name": "Bat",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Bat.png",
+    "artUrl": "Cards/Bat.png",
     "scores": [
       3,
       6,
@@ -554,7 +554,7 @@
   },
   {
     "name": "Dormouse",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Dormouse.png",
+    "artUrl": "Cards/Dormouse.png",
     "scores": [
       5,
       10,
@@ -579,7 +579,7 @@
   },
   {
     "name": "Bumblebee",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Bumblebee.png",
+    "artUrl": "Cards/Bumblebee.png",
     "scores": [
       8,
       18
@@ -607,7 +607,7 @@
   },
   {
     "name": "Crow",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Crow.png",
+    "artUrl": "Cards/Crow.png",
     "scores": [
       4,
       9
@@ -631,7 +631,7 @@
   },
   {
     "name": "Fish",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Fish.png",
+    "artUrl": "Cards/Fish.png",
     "scores": [
       3,
       6,
@@ -653,7 +653,7 @@
   },
   {
     "name": "Koala",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Koala.png",
+    "artUrl": "Cards/Koala.png",
     "scores": [
       3,
       6,
@@ -675,7 +675,7 @@
   },
   {
     "name": "Ladybird",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Ladybird.png",
+    "artUrl": "Cards/Ladybird.png",
     "scores": [
       2,
       5,
@@ -698,7 +698,7 @@
   },
   {
     "name": "Flamingo",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Flamingo.png",
+    "artUrl": "Cards/Flamingo.png",
     "scores": [
       4,
       10,
@@ -723,7 +723,7 @@
   },
   {
     "name": "Duck",
-    "artUrl": "resources/manning/angus/harmonies/Images/Cards/Duck.png",
+    "artUrl": "Cards/Duck.png",
     "scores": [
       2,
       4,
@@ -739,6 +739,30 @@
         "(1, 0)": {
           "height": 2,
           "type": "BUILDING"
+        }
+      }
+    }
+  },
+  {
+    "name": "Panther",
+    "artUrl": "Cards/Panther.png",
+    "scores": [
+      5,
+      11
+    ],
+    "pattern": {
+      "centre": {
+        "height": 1,
+        "type": "FIELD"
+      },
+      "otherSpaces": {
+        "(1, 0)": {
+          "height": 2,
+          "type": "LEAVES"
+        },
+        "(2, 0)": {
+          "height": 2,
+          "type": "LEAVES"
         }
       }
     }

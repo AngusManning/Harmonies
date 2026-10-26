@@ -14,8 +14,8 @@ import java.util.List;
 public class Seat {
     private final Game game;
     private Board board;
-    private List<Card> activeCards;
-    private List<Card> completedCards;
+    private ObservableList<Card> activeCards;
+    private ObservableList<Card> completedCards;
     private Player player;
     private ListProperty<Tile> tiles;
     private Boolean isTurn;
@@ -26,8 +26,8 @@ public class Seat {
         this.player = player;
         this.board = board;
         this.game = game;
-        activeCards = new ArrayList<>();
-        completedCards = new ArrayList<>();
+        activeCards = FXCollections.observableArrayList();
+        completedCards = FXCollections.observableArrayList();
         tiles = new SimpleListProperty<>(FXCollections.observableArrayList());
         isTurn = false;
         hasTakenCard = false;

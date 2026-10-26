@@ -2,6 +2,8 @@ package manning.angus.harmonies.gamelogic;
 
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import javafx.collections.FXCollections;
+import javafx.collections.ObservableList;
 import manning.angus.harmonies.gamelogic.card.Animal;
 import manning.angus.harmonies.gamelogic.scoring.DefautScoringRules;
 
@@ -10,10 +12,10 @@ import java.util.stream.Stream;
 
 public class Game {
     protected List<Animal> animalDeck;
-    protected List<Animal> shop;
+    protected ObservableList<Animal> shop;
     protected List<Seat> seats;
     protected List<Tile> bag;
-    protected List<List<Tile>> tilePool;
+    protected ObservableList<List<Tile>> tilePool;
     protected int turn;
 
     public Game(List<Player> players, List<Animal> animalDeck) {
@@ -103,14 +105,14 @@ public class Game {
     }
 
     protected void populateTilePool() {
-        tilePool = new ArrayList<>(5);
+        tilePool = FXCollections.observableArrayList();
         for (int i = 0; i < 5; i++) {
             pullFromBag();
         }
     }
 
     protected void populateShop() {
-        shop = new ArrayList<>(5);
+        shop = FXCollections.observableArrayList();
         for (int i = 0; i < 5; i++) {
             drawFromDeck();
         }
