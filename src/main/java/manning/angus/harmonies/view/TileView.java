@@ -31,6 +31,9 @@ public class TileView extends Canvas implements Toggle {
         selectedProperty.addListener((observable, oldVal, newVal) -> redraw());
         redraw();
         this.toggleGroupProperty = new SimpleObjectProperty<>();
+        this.setOnMouseClicked((e) -> {
+            setSelected(!selectedProperty.get());
+        });
         System.out.println(getWidth() + ":" + getHeight());
     }
 
@@ -98,4 +101,10 @@ public class TileView extends Canvas implements Toggle {
     public BooleanProperty selectedProperty() {
         return selectedProperty;
     }
+
+    public Tile getTile() {
+        return tile;
+    }
+
+
 }

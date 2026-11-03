@@ -7,19 +7,20 @@ import javafx.collections.FXCollections;
 import javafx.collections.ListChangeListener;
 import javafx.collections.ObservableList;
 import javafx.scene.Node;
+import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 
 import java.util.List;
 import java.util.function.Function;
 
-public abstract class CollectionView<T, V extends Node> extends VBox {
+public abstract class CollectionView<T, V extends Node> extends HBox {
 
-    private ObservableList<T> collection;
+    protected ObservableList<T> collection;
 
     public CollectionView() {
     }
 
-    public CollectionView(ObservableList<T> collection, Function<T, V> viewCreator) {
+    public CollectionView(ObservableList<T> collection) {
         setCollection(collection);
     }
 
@@ -40,7 +41,7 @@ public abstract class CollectionView<T, V extends Node> extends VBox {
         ObservableList<? extends T> list = change.getList();
         while (change.next()) {
             if (change.wasPermutated()) {
-                // Construct a list of the new order of the affected viewsr
+                // Construct a list of the new order of the affected views
                 Node[] newOrder = new Node[change.getTo() - change.getFrom()];
                 for (int i = change.getFrom(); i < change.getTo(); i++) {
                     int newIndex = change.getPermutation(i);
@@ -50,9 +51,19 @@ public abstract class CollectionView<T, V extends Node> extends VBox {
                 getChildren().remove(change.getFrom(), change.getTo());
                 getChildren().addAll(change.getFrom(), List.of(newOrder));
             } else if (change.wasUpdated()) {
-                // Update them I guess?
+                // Update view I guess? - I don't think this is necessary
             } else {
-
+                // Else we have a replacement/addition/removal
+                // First remove the removed elements (if any)
+                if (change.wasRemoved()) {
+                    getChildren().remove(change.getFrom(), change.getFrom() + change.getRemovedSize());
+                }
+                // Then add the added elements (if any)
+                if (change.wasAdded()) {
+                    for (int i = change.getFrom(); i < change.getTo(); i ++) {
+                        getChildren().add(newView(list.get(i)));
+                    }
+                }
             }
         }
     }

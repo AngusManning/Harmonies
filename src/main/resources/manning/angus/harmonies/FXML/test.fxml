@@ -20,6 +20,6 @@
     <Label fx:id="score" text="0" />
 <!--    <ChoiceBox fx:id="tileTypes" />-->
 <!--    <HandView fx:id="testHand" prefHeight="100.0" prefWidth="600.0" tileSize="100" />-->
-    <HandView fx:id="hand" prefHeight="100.0" prefWidth="300.0" tileSize="100" />
+    <TileHandView fx:id="handView" prefHeight="100.0" prefWidth="300.0" tileSize="100" />
     <HBox fx:id="testCards" prefHeight="300"/>
 </VBox>
