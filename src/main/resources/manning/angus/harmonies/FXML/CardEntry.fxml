@@ -9,6 +9,8 @@
 <?import manning.angus.harmonies.view.BoardView?>
 <?import manning.angus.harmonies.view.TileView?>
 <?import manning.angus.harmonies.view.HandView?>
+        >
+
 <VBox xmlns="http://javafx.com/javafx"
       xmlns:fx="http://javafx.com/fxml"
       fx:controller="manning.angus.harmonies.controller.CardEntryController"

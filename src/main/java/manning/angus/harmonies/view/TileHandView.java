@@ -6,12 +6,15 @@ import javafx.scene.control.Toggle;
 import javafx.scene.control.ToggleGroup;
 import manning.angus.harmonies.gamelogic.Tile;
 
-public class TileHandView extends CollectionView<Tile, TileView> {
-    private ToggleGroup toggleGroup;
+public class TileHandView extends SelectableCollectionView<Tile, TileView> {
     private final int tileSize;
-    public TileHandView(@NamedArg("tileSize") int tileSize) {
-        toggleGroup = new ToggleGroup();
+
+    public TileHandView(@NamedArg("tileSize") int tileSize, @NamedArg("toggleGroup") ToggleGroup toggleGroup) {
+        super(toggleGroup);
         this.tileSize = tileSize;
+    }
+    public TileHandView(@NamedArg("tileSize") int tileSize) {
+        this(tileSize, new ToggleGroup());
     }
 
     @Override
@@ -21,45 +24,5 @@ public class TileHandView extends CollectionView<Tile, TileView> {
             tileView.setToggleGroup(toggleGroup);
         }
         return tileView;
-    }
-
-    public void setToggleGroup(ToggleGroup toggleGroup) {
-        this.toggleGroup = toggleGroup;
-        for (Node child : getChildren()) {
-            ((Toggle) child).setToggleGroup(toggleGroup);
-        }
-    }
-
-    public boolean hasTileSelected() {
-        for (Node child : getChildren()) {
-            TileView tileView = (TileView) child;
-            if (tileView.isSelected()) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-
-    public Tile getSelectedTile() {
-        for (Node child : getChildren()) {
-            TileView tileView = (TileView) child;
-            if (tileView.isSelected()) {
-                return tileView.getTile();
-            }
-        }
-        return null;
-    }
-
-    public Tile removeSelectedTile() {
-        int selectedIndex = -1;
-        for (int i = 0; i < getChildren().size(); i++) {
-            TileView tileView = (TileView) getChildren().get(i);
-            if (tileView.isSelected()) {
-                selectedIndex = i;
-                tileView.getToggleGroup().selectToggle(null);
-            }
-        }
-        return collection.remove(selectedIndex);
     }
 }

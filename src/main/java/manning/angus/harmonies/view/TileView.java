@@ -42,7 +42,7 @@ public class TileView extends Canvas implements Toggle {
             GraphicsContext gc = getGraphicsContext2D();
             gc.clearRect(0, 0, size, size);
 
-            if (selectedProperty.get()) {
+            if (isSelected()) {
                 gc.setFill(new RadialGradient(0, 0, size * 0.5, size * 0.5, size * 0.5, false, CycleMethod.NO_CYCLE, List.of(new Stop(0.9, TileGraphics.getColor(tile)), new Stop(1, Color.TRANSPARENT))));
                 gc.fillOval(0, 0, size, size);
             }

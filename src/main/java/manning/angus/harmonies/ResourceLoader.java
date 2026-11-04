@@ -35,7 +35,7 @@ public class ResourceLoader {
             InputStream resource = ResourceLoader.class.getResourceAsStream("Images/" + path);
             return new Image(resource);
         } catch (Exception e) {
-            e.printStackTrace();
+            System.out.println("Error loading image resource at: " + path);
             return null;
         }
     }

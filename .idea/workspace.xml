@@ -4,12 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Began adding generic CollectionView and refactored TileView to implement the Toggle interface">
+    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Tile selection now refactored and working - not fully testes">
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/CardHandView.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/SelectableCollectionView.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/ResourceLoader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/ResourceLoader.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/CollectionView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/CollectionView.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/CardView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/CardView.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileHandView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileHandView.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileView.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/CardEntry.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/CardEntry.fxml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/test.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/test.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -91,6 +95,7 @@
       <recent name="manning.angus.harmonies.applications" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="manning.angus.harmonies.view" />
       <recent name="manning.angus.harmonies" />
       <recent name="manning.angus.harmonies.gameLogic" />
     </key>
@@ -391,7 +396,15 @@
       <option name="project" value="LOCAL" />
       <updated>1793722864459</updated>
     </task>
-    <option name="localTasksCounter" value="17" />
+    <task id="LOCAL-00017" summary="Tile selection now refactored and working - not fully testes">
+      <option name="closed" value="true" />
+      <created>1793724956930</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1793724956930</updated>
+    </task>
+    <option name="localTasksCounter" value="18" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -421,7 +434,8 @@
     <MESSAGE value="Added method to load FXML via the resource loader" />
     <MESSAGE value="Assorted fixes and began to add a card view" />
     <MESSAGE value="Began adding generic CollectionView and refactored TileView to implement the Toggle interface" />
-    <option name="LAST_COMMIT_MESSAGE" value="Began adding generic CollectionView and refactored TileView to implement the Toggle interface" />
+    <MESSAGE value="Tile selection now refactored and working - not fully testes" />
+    <option name="LAST_COMMIT_MESSAGE" value="Tile selection now refactored and working - not fully testes" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -432,7 +446,7 @@
         </breakpoint>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java</url>
-          <line>44</line>
+          <line>42</line>
           <option name="timeStamp" value="22" />
         </line-breakpoint>
       </breakpoints>
