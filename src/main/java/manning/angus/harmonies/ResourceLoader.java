@@ -22,7 +22,8 @@ public class ResourceLoader {
         try {
             InputStream resource = ResourceLoader.class.getResourceAsStream("json/Animals.json");
             System.out.println(resource);
-            return mapper.readValue(resource, new TypeReference<List<Animal>>() {});
+            List<Animal> deck = mapper.readValue(resource, new TypeReference<List<Animal>>() {});
+            return deck;
         } catch (Exception e) {
             e.printStackTrace();
             return null;

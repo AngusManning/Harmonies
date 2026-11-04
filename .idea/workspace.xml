@@ -4,17 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Tile selection now refactored and working - not fully testes">
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/CardHandView.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/SelectableCollectionView.java" afterDir="false" />
+    <list default="true" id="98b2f2d3-a899-4216-8ed0-dd15a20e9dc5" name="Changes" comment="Implemented CardHandView, refactored TileHandView again to pull out shared code to SelectableCollectionView">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/ResourceLoader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/ResourceLoader.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/controller/TestController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/CardView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/CardView.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileHandView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileHandView.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/manning/angus/harmonies/view/TileView.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/CardEntry.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/CardEntry.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/test.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/manning/angus/harmonies/FXML/test.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -404,7 +397,15 @@
       <option name="project" value="LOCAL" />
       <updated>1793724956930</updated>
     </task>
-    <option name="localTasksCounter" value="18" />
+    <task id="LOCAL-00018" summary="Implemented CardHandView, refactored TileHandView again to pull out shared code to SelectableCollectionView">
+      <option name="closed" value="true" />
+      <created>1793751191304</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1793751191305</updated>
+    </task>
+    <option name="localTasksCounter" value="19" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -435,7 +436,8 @@
     <MESSAGE value="Assorted fixes and began to add a card view" />
     <MESSAGE value="Began adding generic CollectionView and refactored TileView to implement the Toggle interface" />
     <MESSAGE value="Tile selection now refactored and working - not fully testes" />
-    <option name="LAST_COMMIT_MESSAGE" value="Tile selection now refactored and working - not fully testes" />
+    <MESSAGE value="Implemented CardHandView, refactored TileHandView again to pull out shared code to SelectableCollectionView" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implemented CardHandView, refactored TileHandView again to pull out shared code to SelectableCollectionView" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

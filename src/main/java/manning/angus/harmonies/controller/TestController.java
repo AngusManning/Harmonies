@@ -64,7 +64,7 @@ public class TestController {
 //        Animal testBat = animalDeck.stream().filter((a) -> a.getName().equals("Bat")).findFirst().get();
 //        Animal testSquirrel = animalDeck.stream().filter((a) -> a.getName().equals("Squirrel")).findFirst().get();
         System.out.println(animalDeck.size());
-        sandboxCardHand = FXCollections.observableArrayList(animalDeck);
+        sandboxCardHand = FXCollections.observableArrayList(ResourceLoader.getDefaultAnimalDeck());
         animalDeck.sort(Comparator.comparing(Card::getName));
         cardHandView.setCollection(sandboxCardHand);
     }
